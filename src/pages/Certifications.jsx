@@ -171,7 +171,10 @@ export default function Certifications() {
           <h2>Compare the qualifications</h2>
         </SectionHeading>
         <div className="table-wrap">
-          <table>
+          <table
+            className="qualification-table"
+            aria-label="Compare the qualifications"
+          >
             <thead>
               <tr>
                 <th scope="col">Level</th>
@@ -183,26 +186,32 @@ export default function Certifications() {
             <tbody>
               <tr>
                 <td>Level 1</td>
-                <td>CEA™ — Cost Engineering Associate</td>
-                <td>30–45 days</td>
-                <td>
+                <td data-label="Qualification">
+                  CEA™ — Cost Engineering Associate
+                </td>
+                <td data-label="Duration">30–45 days</td>
+                <td data-label="Focus">
                   Build a common foundation in practical cost engineering.
                 </td>
               </tr>
               <tr>
                 <td>Level 2</td>
-                <td>CEP™ — Cost Engineering Practitioner</td>
-                <td>90 days</td>
-                <td>
+                <td data-label="Qualification">
+                  CEP™ — Cost Engineering Practitioner
+                </td>
+                <td data-label="Duration">90 days</td>
+                <td data-label="Focus">
                   Develop technology-specific costing skills and practical
                   models.
                 </td>
               </tr>
               <tr>
                 <td>Level 3</td>
-                <td>CEE™ — Cost Engineering Expert</td>
-                <td>6 months</td>
-                <td>
+                <td data-label="Qualification">
+                  CEE™ — Cost Engineering Expert
+                </td>
+                <td data-label="Duration">6 months</td>
+                <td data-label="Focus">
                   Advance into technical expertise and strategic application.
                 </td>
               </tr>
