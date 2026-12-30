@@ -708,7 +708,8 @@ strong {
 }
 .aice-metrics {
   display: flex;
-  gap: 25px;
+  flex-wrap: wrap;
+  gap: 12px 25px;
   align-items: center;
   margin-bottom: 17px;
 }
@@ -971,7 +972,7 @@ strong {
   gap: 7px;
   align-items: center;
   flex-wrap: wrap;
-  color: #71808e;
+  color: #596b7a;
   font-size: 12px;
   margin-bottom: 13px;
 }
@@ -2111,8 +2112,6 @@ input[type='checkbox'] {
   --accent: #bc3037;
   --max: 1240px;
   font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
-  color: var(--ink);
-  background: #fff;
   font-synthesis: none;
 }
 
