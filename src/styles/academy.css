@@ -52,7 +52,7 @@ summary:focus-visible {
   outline: 3px solid #5c9ac9;
   outline-offset: 3px;
 }
-svg:not(.brand svg) {
+svg:where(:not(.brand svg, [role='img'])) {
   width: 21px;
   height: 21px;
   flex: none;
@@ -1233,6 +1233,45 @@ td {
 }
 tr:last-child td {
   border: 0;
+}
+@media (max-width: 600px) {
+  .qualification-table {
+    min-width: 0;
+    display: block;
+  }
+  .qualification-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .qualification-table tbody,
+  .qualification-table tr {
+    display: block;
+  }
+  .qualification-table td {
+    display: grid;
+    gap: 3px;
+    padding: 8px 16px;
+    border: 0;
+    overflow-wrap: anywhere;
+  }
+  .qualification-table td:first-child {
+    display: block;
+    background: #edf3f8;
+    color: var(--navy);
+    font-weight: 600;
+  }
+  .qualification-table td:last-child {
+    padding-bottom: 16px;
+  }
+  .qualification-table td[data-label]::before {
+    content: attr(data-label);
+    font-size: 12px;
+    color: var(--blue);
+    font-weight: 600;
+  }
 }
 .quiet-empty {
   padding: 26px;
