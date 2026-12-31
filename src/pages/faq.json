@@ -1,0 +1,577 @@
+[
+  {
+    "title": "About iCost Academy",
+    "questions": [
+      {
+        "question": "What is iCost Academy?",
+        "answer": "A specialized School of Cost & Value Engineering focused on practical education, mentorship, competency certification and organizational capability development.",
+        "id": "A01"
+      },
+      {
+        "question": "What is the Academy’s purpose?",
+        "answer": "Transform engineering knowledge into practical competency and competency into business value.",
+        "id": "A02"
+      },
+      {
+        "question": "What makes the Academy different?",
+        "answer": "The emphasis is on applying engineering principles, building cost models and demonstrating competency, not merely completing courses.",
+        "id": "A05"
+      },
+      {
+        "question": "Who founded iCost Academy?",
+        "answer": "MM Kuppusamy, Founder & Program Director, brings over two decades of industry experience in cost engineering, sourcing and value engineering.",
+        "id": "A06"
+      },
+      {
+        "question": "What are the core values?",
+        "answer": "Integrity, technical excellence, practical application, competency first, continuous learning and value creation.",
+        "id": "A07"
+      },
+      {
+        "question": "Is this a university?",
+        "answer": "No. Academy-issued professional credentials are not university degrees or government-recognized academic qualifications unless explicitly established.",
+        "id": "A10"
+      },
+      {
+        "question": "Where is the Academy located?",
+        "answer": "Burnaby, British Columbia, Canada, and Mangadu, Chennai, India, as described on the Contact page.",
+        "id": "A11"
+      }
+    ]
+  },
+  {
+    "title": "Cost Engineering & Career Relevance",
+    "questions": [
+      {
+        "question": "What is Cost Engineering?",
+        "answer": "Applying engineering, analytical and commercial principles to understand, manage and optimize product or project costs.",
+        "id": "B01"
+      },
+      {
+        "question": "What is Should-Costing?",
+        "answer": "Estimating a reasonable product cost from material, manufacturing, resources, volume and commercial assumptions.",
+        "id": "B02"
+      },
+      {
+        "question": "How does Cost Engineering differ from estimation?",
+        "answer": "Estimation predicts cost; Cost Engineering also addresses cost drivers, optimization, value and commercial decisions.",
+        "id": "B04"
+      },
+      {
+        "question": "What is Value Engineering?",
+        "answer": "Analyzing required functions to improve value without compromising essential performance or quality.",
+        "id": "B07"
+      },
+      {
+        "question": "How do Design-to-Cost and Design-to-Value differ?",
+        "answer": "Design-to-Cost targets an agreed cost; Design-to-Value optimizes the relationship between customer needs, performance and cost.",
+        "id": "B08"
+      },
+      {
+        "question": "What is Fact-Based Negotiation?",
+        "answer": "Preparing supplier negotiations using validated technical, market and commercial evidence.",
+        "id": "B09"
+      },
+      {
+        "question": "Is costing relevant to procurement?",
+        "answer": "Yes. It supports quotation analysis, cost gap identification and evidence-based negotiations.",
+        "id": "B10"
+      }
+    ]
+  },
+  {
+    "title": "Programs & Technical Mentorship",
+    "questions": [
+      {
+        "question": "What programs are offered?",
+        "answer": "Mechanical, PCB & PCBA, Electromechanical, DtC/DtV/VAVE, Fact-Based Negotiation and Beyond Technical. Check current intake status.",
+        "id": "C01"
+      },
+      {
+        "question": "What does Mechanical Should-Costing cover?",
+        "answer": "Casting, machining, forging, sheet metal and stamping, plastics and injection molding, welding and fabrication; typically four months.",
+        "id": "C02"
+      },
+      {
+        "question": "What does PCB & PCBA cover?",
+        "answer": "PCB fabrication, electronic components, assembly processes and practical cost models; typically four months.",
+        "id": "C03"
+      },
+      {
+        "question": "What does Electromechanical Costing cover?",
+        "answer": "Wire harnesses, cable processing, LV/HV applications and electrical assemblies; proposed duration 8–12 weeks.",
+        "id": "C04"
+      },
+      {
+        "question": "What does DtC, DtV & VAVE cover?",
+        "answer": "Functional analysis, DFMA, manufacturing alternatives and value improvement; proposed duration 4–8 weeks.",
+        "id": "C05"
+      },
+      {
+        "question": "What does Fact-Based Negotiation cover?",
+        "answer": "Supplier cost breakdowns, quotation analysis, cost gaps and negotiation preparation; workshop format typically 3–4 hours.",
+        "id": "C06"
+      },
+      {
+        "question": "What is Beyond Technical?",
+        "answer": "Career readiness, communication, business understanding, interviews and professional branding; up to four months.",
+        "id": "C07"
+      },
+      {
+        "question": "What deliverables are included?",
+        "answer": "Depending on scope: live mentorship, learning materials, templates, workbooks, exercises, case studies and assessments.",
+        "id": "C09"
+      },
+      {
+        "question": "Will I develop my own cost model?",
+        "answer": "Yes, practical model development and explaining assumptions are central objectives of technical mentorship.",
+        "id": "C10"
+      },
+      {
+        "question": "Are all programs open now?",
+        "answer": "No. Some are active cohorts and others are planned or demand-based. Check the Programs page.",
+        "id": "C14"
+      }
+    ]
+  },
+  {
+    "title": "Eligibility & Admissions",
+    "questions": [
+      {
+        "question": "Who can join?",
+        "answer": "Engineers, estimators, sourcing, procurement, manufacturing, design professionals, managers and aspiring cost engineers, subject to eligibility.",
+        "id": "D01"
+      },
+      {
+        "question": "Can fresh graduates join?",
+        "answer": "Yes, subject to program requirements; foundation learning develops basic practical skills.",
+        "id": "D02"
+      },
+      {
+        "question": "Can senior professionals join foundation programs?",
+        "answer": "Yes. Foundation competency is not determined by years of experience alone.",
+        "id": "D03"
+      },
+      {
+        "question": "Can I join without costing experience?",
+        "answer": "Yes, suitable foundation programs start with fundamentals.",
+        "id": "D04"
+      },
+      {
+        "question": "How do I choose a program?",
+        "answer": "Match your work domain and learning objective to the program scope; request guidance if uncertain.",
+        "id": "D08"
+      },
+      {
+        "question": "How does admission work?",
+        "answer": "Enquiry, program selection, eligibility review where applicable, registration, payment, student terms and confirmation.",
+        "id": "D10"
+      },
+      {
+        "question": "Is there a student agreement?",
+        "answer": "Applicable cohorts require acceptance of learning, attendance, confidentiality, payment and conduct terms.",
+        "id": "D12"
+      }
+    ]
+  },
+  {
+    "title": "Learning Methodology",
+    "questions": [
+      {
+        "question": "Are sessions live?",
+        "answer": "Core mentorship is live and mentor-led, supporting questions, discussion and practical explanations.",
+        "id": "E01"
+      },
+      {
+        "question": "What is the learning methodology?",
+        "answer": "Learn fundamentals, apply principles, practice calculations, validate competency and transform knowledge into business value.",
+        "id": "E02"
+      },
+      {
+        "question": "How much self-study is expected?",
+        "answer": "Typically 30–60 minutes daily in addition to live sessions, subject to cohort requirements.",
+        "id": "E03"
+      },
+      {
+        "question": "Are assignments mandatory?",
+        "answer": "Where specified, assignments are required for progress and assessment eligibility.",
+        "id": "E04"
+      },
+      {
+        "question": "Are sessions on weekends?",
+        "answer": "Many cohorts accommodate working professionals through weekend schedules; confirm exact timings.",
+        "id": "E05"
+      },
+      {
+        "question": "Are recordings provided?",
+        "answer": "Not automatically. Access depends on the program policy, attendance and student agreement.",
+        "id": "E06"
+      },
+      {
+        "question": "What happens if I miss sessions repeatedly?",
+        "answer": "Continued access and assessment eligibility may be affected under the student agreement.",
+        "id": "E08"
+      },
+      {
+        "question": "Will mentors review my models?",
+        "answer": "Applicable programs provide practical feedback; frequency and individual review scope vary.",
+        "id": "E10"
+      },
+      {
+        "question": "Do I need commercial costing software?",
+        "answer": "Requirements vary. Spreadsheet-based learning may be used; commercial licenses are not automatically included.",
+        "id": "E13"
+      }
+    ]
+  },
+  {
+    "title": "Professional Certifications",
+    "questions": [
+      {
+        "question": "What is Academy certification?",
+        "answer": "An Academy-issued credential recognizing demonstrated competency within a defined discipline.",
+        "id": "F01"
+      },
+      {
+        "question": "What levels are offered?",
+        "answer": "L1 Foundation, L2 Practitioner, L3 Expert, with L4 Professional Diploma and L5 Master Diploma upcoming.",
+        "id": "F02"
+      },
+      {
+        "question": "What is L1?",
+        "answer": "Fundamental principles, basic technical calculations and foundational competency.",
+        "id": "F03"
+      },
+      {
+        "question": "What is L2?",
+        "answer": "Independent application, detailed model development, validation and practical problem-solving.",
+        "id": "F04"
+      },
+      {
+        "question": "What is L3?",
+        "answer": "Advanced application, complex problem-solving, optimization, innovation and professional leadership.",
+        "id": "F05"
+      },
+      {
+        "question": "What are L4 and L5?",
+        "answer": "Planned higher-level qualifications; requirements and duration will be announced when finalized.",
+        "id": "F06"
+      },
+      {
+        "question": "How long are certification levels?",
+        "answer": "L1 framework approximately 30 days, L2 three months; L3 duration to be confirmed. These differ from full mentorship duration.",
+        "id": "F07"
+      },
+      {
+        "question": "Can experienced professionals enter L2 or L3 directly?",
+        "answer": "Equivalent competency may be considered subject to route availability and eligibility.",
+        "id": "F09"
+      },
+      {
+        "question": "What certification routes exist?",
+        "answer": "Academy-integrated mentorship and assessment; independent professional certification is planned.",
+        "id": "F10"
+      },
+      {
+        "question": "Is certification automatic after training?",
+        "answer": "No. Applicable attendance, learning, assessment and competency requirements must be fulfilled.",
+        "id": "F12"
+      },
+      {
+        "question": "What does assessment include?",
+        "answer": "Depending on level: examinations, calculations, models, assignments, projects or presentations.",
+        "id": "F13"
+      },
+      {
+        "question": "Is certification internationally recognized?",
+        "answer": "Employer acceptance varies. External accreditation or government recognition should not be assumed.",
+        "id": "F16"
+      },
+      {
+        "question": "Can employers verify credentials?",
+        "answer": "Use the official verification facility when available or contact the Academy directly.",
+        "id": "F19"
+      },
+      {
+        "question": "Does certification expire?",
+        "answer": "Validity and renewal depend on the applicable credential policy.",
+        "id": "F20"
+      }
+    ]
+  },
+  {
+    "title": "Enrolment & Administrative Support",
+    "questions": [
+      {
+        "question": "Can I transfer to another batch?",
+        "answer": "Transfers depend on availability, progress and applicable policy; they are not automatic.",
+        "id": "G13"
+      },
+      {
+        "question": "Can my employer arrange my enrolment?",
+        "answer": "Yes, employer-sponsored participation may be arranged. Contact the Academy to coordinate admission and organizational requirements.",
+        "id": "G14"
+      }
+    ]
+  },
+  {
+    "title": "Career Development",
+    "questions": [
+      {
+        "question": "Is employment guaranteed?",
+        "answer": "No. The Academy develops competency and career readiness, not guaranteed employment.",
+        "id": "H01"
+      },
+      {
+        "question": "Is placement assistance provided?",
+        "answer": "Career guidance and interview support may be available through applicable initiatives; confirm scope.",
+        "id": "H02"
+      },
+      {
+        "question": "Can procurement professionals transition into costing?",
+        "answer": "Yes. Commercial experience plus manufacturing knowledge and model-building skills can support the transition.",
+        "id": "H03"
+      },
+      {
+        "question": "Will my salary increase?",
+        "answer": "No salary outcome is guaranteed; experience, market demand and employer decisions matter.",
+        "id": "H06"
+      },
+      {
+        "question": "Is interview preparation available?",
+        "answer": "Relevant Beyond Technical initiatives and Knowledge Hub resources may support preparation.",
+        "id": "H07"
+      },
+      {
+        "question": "Can I build a portfolio?",
+        "answer": "Yes, practical models and case studies can demonstrate learning, subject to confidentiality and intellectual property terms.",
+        "id": "H09"
+      }
+    ]
+  },
+  {
+    "title": "Corporate Solutions",
+    "questions": [
+      {
+        "question": "What corporate solutions are offered?",
+        "answer": "Technical training, Cost Engineering capability development and technical talent and workforce solutions.",
+        "id": "I01"
+      },
+      {
+        "question": "Can training be customized?",
+        "answer": "Yes, around industry, product, team experience and agreed business objectives.",
+        "id": "I03"
+      },
+      {
+        "question": "Can you assess our existing team?",
+        "answer": "Competency assessment and gap analysis can be scoped into capability development.",
+        "id": "I05"
+      },
+      {
+        "question": "Can you help establish a new costing function?",
+        "answer": "Relevant solutions support role mapping, team development, learning and methodology alignment.",
+        "id": "I06"
+      },
+      {
+        "question": "Can you improve an existing function?",
+        "answer": "The Capability Accelerator supports skills assessment, advanced learning and methodology alignment.",
+        "id": "I07"
+      },
+      {
+        "question": "Can you support technical hiring?",
+        "answer": "Scope may include role mapping, screening, interview support, evaluation and onboarding recommendations.",
+        "id": "I10"
+      },
+      {
+        "question": "What are the five corporate packages?",
+        "answer": "Corporate Technical Excellence (3–5 days); Procurement Cost Intelligence (2–3 days); Design & Value Transformation (3–5 days); Build Your Cost Engineering Team (2–3 months); Cost Engineering Capability Accelerator (3–6 months). Scope and duration are indicative and can be customized.",
+        "id": "I12"
+      },
+      {
+        "question": "Can training be online or onsite?",
+        "answer": "Delivery mode is agreed based on location, requirements and commercial scope.",
+        "id": "I15"
+      },
+      {
+        "question": "Can we use our own drawings?",
+        "answer": "Subject to authorization, confidentiality, technical feasibility and agreed scope.",
+        "id": "I18"
+      },
+      {
+        "question": "How is effectiveness measured?",
+        "answer": "Depending on scope: baseline assessment, practical exercises, technical reviews and progress checkpoints.",
+        "id": "I20"
+      },
+      {
+        "question": "Are cost savings guaranteed?",
+        "answer": "No. Actual savings depend on implementation, business conditions and organizational decisions.",
+        "id": "I21"
+      },
+      {
+        "question": "Can we request a proposal?",
+        "answer": "Yes. Provide team size, technical requirements and expected outcomes for a scoped proposal.",
+        "id": "I23"
+      }
+    ]
+  },
+  {
+    "title": "iCost Knowledge Hub",
+    "questions": [
+      {
+        "question": "What is the Knowledge Hub?",
+        "answer": "A professional resource platform for continuous learning in costing, sourcing, value engineering and career development.",
+        "id": "J01"
+      },
+      {
+        "question": "What are the knowledge domains?",
+        "answer": "Cost Engineering, Should-Costing, Strategic Sourcing, VAVE and Career/Interview, with AI resources integrated across domains.",
+        "id": "J02"
+      },
+      {
+        "question": "What resource types are offered?",
+        "answer": "Articles, e-books, white papers, presentations, templates, calculators, cases and assessments, subject to publication status.",
+        "id": "J03"
+      },
+      {
+        "question": "Is access free?",
+        "answer": "Three access categories: Free, Membership and Premium.",
+        "id": "J04"
+      },
+      {
+        "question": "How do Membership and Premium differ?",
+        "answer": "Membership follows applicable entitlements; premium resources may require separate purchase or authorization.",
+        "id": "J07"
+      },
+      {
+        "question": "Can I use the Hub without mentorship?",
+        "answer": "Yes, subject to the access conditions for the selected resource.",
+        "id": "J08"
+      },
+      {
+        "question": "Are calculators available?",
+        "answer": "The catalogue includes tools for machine hour rate, cycle time, material, yield, gross weight, energy, savings and payback.",
+        "id": "J10"
+      },
+      {
+        "question": "Can I download Excel templates?",
+        "answer": "Availability and access depend on the specific resource and publication status.",
+        "id": "J11"
+      }
+    ]
+  },
+  {
+    "title": "Events, Workshops & Community",
+    "questions": [
+      {
+        "question": "Are introductory workshops available?",
+        "answer": "Yes, selected events introduce costing fundamentals and career relevance.",
+        "id": "K01"
+      },
+      {
+        "question": "How does a workshop differ from mentorship?",
+        "answer": "Workshops are focused and short; mentorship provides structured development and practical exercises over time.",
+        "id": "K02"
+      },
+      {
+        "question": "Does the Academy organize conferences?",
+        "answer": "Yes, including the Global Cost Engineering Conference.",
+        "id": "K05"
+      },
+      {
+        "question": "What is the Cost Engineering Community?",
+        "answer": "A professional knowledge-sharing initiative connecting costing, sourcing and value engineering practitioners.",
+        "id": "K09"
+      },
+      {
+        "question": "Can non-students join the community?",
+        "answer": "Participation may be open subject to admission and conduct requirements.",
+        "id": "K10"
+      }
+    ]
+  },
+  {
+    "title": "Student Portal & Alumni",
+    "questions": [
+      {
+        "question": "What is the Student Portal?",
+        "answer": "A centralized platform intended for authorized student resources and information.",
+        "id": "L01"
+      },
+      {
+        "question": "How do I get login credentials?",
+        "answer": "Eligible students receive instructions through enrolment and portal activation.",
+        "id": "L02"
+      },
+      {
+        "question": "Can I access materials after graduation?",
+        "answer": "Depends on agreed access duration, resource type and membership conditions.",
+        "id": "L05"
+      },
+      {
+        "question": "How do I raise a concern?",
+        "answer": "Contact the designated support channel with batch details and a clear description.",
+        "id": "L09"
+      }
+    ]
+  },
+  {
+    "title": "International Professionals",
+    "questions": [
+      {
+        "question": "Can I participate outside India?",
+        "answer": "Yes, subject to program availability and time zone compatibility.",
+        "id": "M01"
+      },
+      {
+        "question": "How are time zones handled?",
+        "answer": "Cohort schedules are communicated; confirm your local time before enrolling.",
+        "id": "M03"
+      },
+      {
+        "question": "Do overseas students receive the same certification?",
+        "answer": "Candidates meeting the same requirements may receive the corresponding Academy credential.",
+        "id": "M06"
+      }
+    ]
+  },
+  {
+    "title": "Ethics, Confidentiality & Policies",
+    "questions": [
+      {
+        "question": "Can I share company drawings?",
+        "answer": "Only with appropriate authorization and compliance with confidentiality obligations.",
+        "id": "N03"
+      },
+      {
+        "question": "Can I resell Academy templates?",
+        "answer": "Unauthorized resale or redistribution is not permitted where restricted by licensing terms.",
+        "id": "N05"
+      },
+      {
+        "question": "What if someone submits another person's assignment?",
+        "answer": "Misrepresentation may violate academic integrity; consequences follow applicable conduct and assessment policies.",
+        "id": "N07"
+      }
+    ]
+  },
+  {
+    "title": "Contact & Partnerships",
+    "questions": [
+      {
+        "question": "How can I contact the Academy?",
+        "answer": "Email support@icostacademy.com; Canada +1 778 714 9838; India +91 80728 94115.",
+        "id": "O01"
+      },
+      {
+        "question": "How do I enquire about programs?",
+        "answer": "Contact our team with your professional background, preferred discipline and learning objectives. We can guide you toward a suitable program and share current enrolment and course fee details directly.",
+        "id": "O02"
+      },
+      {
+        "question": "Can I request a syllabus?",
+        "answer": "Yes. Contact the Academy for the current syllabus, learning outcomes, duration and enrolment details.",
+        "id": "O05"
+      }
+    ]
+  }
+]
