@@ -437,9 +437,10 @@
   font-size: .875rem;
   letter-spacing: .06em;
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: none;
   margin-bottom: 1rem;
 }
+.iai-overview-eyebrow { text-transform: uppercase; }
 .iai-hero-ctas a, .iai-dark-cta {
   display: inline-flex;
   align-items: center;

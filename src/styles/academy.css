@@ -1961,6 +1961,8 @@ input[type='checkbox'] {
 }
 
 .tool-page {
+  --navy: #183b5b;
+  --blue: #20567a;
   max-width: 1500px;
   padding: 24px 28px 50px;
 }
