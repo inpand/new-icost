@@ -1,0 +1,179 @@
+#contact {
+  container-type: inline-size;
+}
+#contact > .page {
+  padding-top: 0;
+}
+#contact .page-hero {
+  margin-inline: calc(50% - 50cqw);
+  padding: clamp(28px, 3vw, 58px) 5%;
+  text-align: center;
+  border-bottom: 3px solid #20a9ed;
+  background:
+    linear-gradient(#81ccff15 1px, transparent 1px) 0 center / 55px 55px,
+    linear-gradient(90deg, #81ccff15 1px, transparent 1px) 0 0 / 55px 55px,
+    linear-gradient(120deg, #1b165f, #14265c 57%, #10358e);
+}
+#contact .page-intro {
+  max-width: 1600px;
+  margin: auto;
+  padding: clamp(36px, 4vw, 68px) 16px;
+  min-height: clamp(320px, 22.5vw, 431px);
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  border-radius: 30px;
+  border: 1px solid #81dbff99;
+  background:
+    repeating-linear-gradient(45deg, #ffffff0e 0 1px, transparent 1px 31px),
+    repeating-linear-gradient(-45deg, #ffffff0e 0 1px, transparent 1px 31px),
+    linear-gradient(120deg, #1b165f, #14265c 57%, #10358e);
+}
+#contact .page-hero h1 {
+  color: white;
+  max-width: none;
+}
+#contact .page-hero span {
+  color: #89dcff;
+}
+#contact .page-hero p {
+  color: #d4e5f7;
+  margin: 0;
+}
+#contact .actions {
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+#contact .page-hero a {
+  border-radius: 11px;
+  padding: 16px 25px;
+  background: #102c44;
+  border-color: #608499;
+  color: white;
+}
+#contact .page-hero .primary {
+  background: #89dcff;
+  border-color: transparent;
+  color: #082338;
+}
+#contact .page-hero a:hover {
+  filter: brightness(1.15);
+}
+#enquiry-form {
+  scroll-margin-top: 120px;
+}
+
+#contact .page-hero {
+  margin-bottom: 0;
+}
+.contact-details {
+  margin-inline: calc(50% - 50cqw);
+  padding: clamp(36px, 3.5vw, 68px) 4cqw 28px;
+  background: radial-gradient(ellipse at top left, #e1f1ff, transparent 35%),
+    radial-gradient(ellipse at bottom right, #dceeff, transparent 35%), #f6faff;
+}
+.contact-details h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.contact-details h2 span {
+  color: #126dcc;
+}
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.42fr;
+  gap: 20px;
+  max-width: 1600px;
+  margin: auto;
+}
+.detail-card {
+  --tone: #119065;
+  position: relative;
+  isolation: isolate;
+  padding: clamp(20px, 1.75vw, 33px);
+  border: 1px solid #d3e6ff;
+  border-radius: 20px;
+  background: linear-gradient(150deg, white 65%, #e7f3ff);
+  box-shadow: 0 6px 28px #1437660e;
+  overflow-wrap: anywhere;
+}
+.detail-email { --tone: #6835b9; }
+.detail-address { --tone: #1962bc; }
+.detail-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 17px;
+  background: linear-gradient(var(--tone), var(--tone)) 70px 90% / 27px 2px no-repeat;
+}
+.detail-card h3 span {
+  display: grid;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(140deg, #ffffff45, transparent), var(--tone);
+  box-shadow: 0 5px 14px #11254726;
+}
+.detail-card h3 svg { width: 24px; }
+.detail-mark {
+  position: absolute;
+  z-index: -1;
+  right: 16px;
+  bottom: 16px;
+  width: min(46%, 170px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #cde8ff;
+  color: var(--tone);
+  opacity: .14;
+}
+.detail-mark svg { width: 62%; height: auto; }
+.detail-card strong {
+  display: block;
+  color: var(--navy);
+  margin-bottom: 5px;
+}
+.detail-card a {
+  color: #105584;
+  font-weight: 600;
+}
+.detail-phone div + div {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #ccdeef;
+}
+.detail-email .secondary { margin-top: 16px; }
+.detail-locations {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+.detail-locations > div + div {
+  border-left: 1px solid #ccdeef;
+  padding-left: 15px;
+}
+.detail-locations p { margin-bottom: 8px; }
+.detail-locations .secondary {
+  background: #e5f2ff;
+  border: none;
+  min-height: 36px;
+  padding: 6px 12px;
+}
+.detail-card a:hover { text-decoration: underline; }
+@media (max-width: 1100px) {
+  .detail-grid { grid-template-columns: 1fr 1fr; }
+  .detail-address { grid-column: 1 / -1; }
+}
+@media (max-width: 660px) {
+  .detail-grid, .detail-locations { grid-template-columns: 1fr; }
+  .detail-locations > div + div {
+    border: none;
+    border-top: 1px solid #ccdeef;
+    padding: 15px 0 0;
+  }
+}
