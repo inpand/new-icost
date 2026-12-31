@@ -1,3 +1,4 @@
+import { useState, useEffect } from 'react'
 import AiceFeature from '../components/AiceFeature'
 import {
   ArrowIcon,
@@ -16,47 +17,162 @@ import {
 import { Link } from 'react-router-dom'
 import SectionHeading from '../components/SectionHeading'
 import ActionLink from '../components/ActionLink'
-export default function Home() {
+const HERO_SLIDES = [
+  {
+    id: 'expertise',
+    mergeRight: false,
+    image: '/v72/hero-office.jpg',
+    eyebrow: 'School of Cost Engineering',
+    titleLines: ['Build expertise.'],
+    titleAccent: 'Engineer better costs.',
+    lead: 'Practical education, professional certifications and industry-focused cost engineering solutions.',
+    body: 'iCost Academy helps engineers, sourcing professionals and organizations develop the capabilities to understand product cost, improve value and make better business decisions.',
+    primaryCta: { label: 'Explore learning programs', to: '/programs' },
+    secondaryCta: { label: 'Solutions for organizations', to: '/corporate' },
+  },
+  {
+    id: 'knowledge',
+    mergeRight: true,
+    image: '/v72/hero.png',
+    eyebrow: null,
+    titleLines: ['Engineering Knowledge.', 'Cost Intelligence.'],
+    titleAccent: 'Business Value.',
+    lead: 'Master Cost Engineering, Should-Costing and Value Engineering through industry-led mentorship, hands-on cost modeling, professional certifications and corporate capability development.',
+    body: null,
+    primaryCta: { label: 'Explore Programs', to: '/programs' },
+    secondaryCta: { label: 'Explore Corporate Solutions', to: '/corporate' },
+  },
+]
+
+const HERO_HIGHLIGHTS = [
+  'Industry-Led Live Mentorship',
+  'Hands-On Should-Cost Modeling',
+  'Competency-Based Certification',
+]
+
+const HERO_STATS = [
+  { value: '20+', label: 'Years of Founder Industry Experience', icon: 'cap' },
+  { value: '3,000+', label: 'Professional Community Reach', icon: 'community' },
+  { value: '12,000+', label: 'LinkedIn Followers', icon: 'linkedin' },
+  { value: '500+', label: 'Global Conference Registrations', icon: 'calendar' },
+]
+
+function HeroStatIcon({ type }) {
+  if (type === 'cap') {
+    return (
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 3 2 8l10 5 8-4v5h2V8L12 3Zm-6 8.8V16c0 2.2 2.7 4 6 4s6-1.8 6-4v-4.2l-6 3-6-3Z" />
+      </svg>
+    )
+  }
+  if (type === 'community') {
+    return (
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M16 11c1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3 1.3 3 3 3Zm-8 0c1.7 0 3-1.3 3-3S9.7 5 8 5 5 6.3 5 8s1.3 3 3 3Zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13Zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 2 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5Z" />
+      </svg>
+    )
+  }
+  if (type === 'linkedin') {
+    return (
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.3 18H5.7v-8h2.6v8ZM7 8.9a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm11 9.1h-2.6v-4.1c0-1-.4-1.7-1.3-1.7-.7 0-1.1.5-1.3 1-.1.2-.1.4-.1.7V18h-2.6v-8h2.5v1.1c.4-.6 1-1.3 2.4-1.3 1.7 0 3 1.1 3 3.6V18Z" />
+      </svg>
+    )
+  }
   return (
-    <main id="home" className="page home-page">
-      <section className="home-hero">
-        <div className="hero-text">
-          <span className="eyebrow brand-kicker">
-            School of Cost Engineering
-          </span>
-          <h1>
-            Build expertise.
-            <br />
-            <span>Engineer better costs.</span>
-          </h1>
-          <p className="hero-lead">
-            Practical education, professional certifications and
-            industry-focused cost engineering solutions.
-          </p>
-          <p>
-            iCost Academy helps engineers, sourcing professionals and
-            organizations develop the capabilities to understand product cost,
-            improve value and make better business decisions.
-          </p>
-          <div className="actions">
-            <ActionLink to="/programs" variant="primary">
-              Explore learning programs
-            </ActionLink>
-            <ActionLink to="/corporate" variant="secondary">
-              Solutions for organizations
-            </ActionLink>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 16H5V10h14v10ZM5 8V6h14v2H5Zm5.5 8.5-2.8-2.8 1.4-1.4 1.4 1.4 3.9-3.9 1.4 1.4-5.3 5.3Z" />
+    </svg>
+  )
+}
+
+export default function Home() {
+  const [activeSlide, setActiveSlide] = useState(0)
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % HERO_SLIDES.length)
+    }, 30000)
+    return () => clearInterval(timer)
+  }, [activeSlide])
+
+  const slide = HERO_SLIDES[activeSlide]
+
+  return (
+    <main id="home" className="home-page">
+      <section
+        className={`home-hero-banner${slide.mergeRight ? ' is-merge-right' : ''}`}
+        style={{ backgroundImage: `url('${slide.image}')` }}
+        aria-label="iCost Academy Hero"
+      >
+        <div className="home-hero-scrim" aria-hidden="true" />
+        <div className="home-hero-inner">
+          <div key={slide.id} className="home-hero-slide">
+            {slide.eyebrow && (
+              <span className="home-hero-eyebrow">{slide.eyebrow}</span>
+            )}
+            <h1>
+              {slide.titleLines.map((line) => (
+                <span key={line} className="hero-title-line">
+                  {line}
+                </span>
+              ))}
+              <span className="hero-title-accent">{slide.titleAccent}</span>
+            </h1>
+            <p className="home-hero-lead">{slide.lead}</p>
+            {slide.body && <p className="home-hero-body">{slide.body}</p>}
+            <div className="actions home-hero-actions">
+              <ActionLink to={slide.primaryCta.to} variant="hero-white">
+                {slide.primaryCta.label}
+              </ActionLink>
+              <ActionLink to={slide.secondaryCta.to} variant="hero-white">
+                {slide.secondaryCta.label}
+              </ActionLink>
+            </div>
           </div>
-          <div className="hero-note">Empowering Cost Engineers</div>
-        </div>
-        <div className="photograph hero-photo">
-          <img
-            src="/v72/hero.png"
-            alt="Illustrative industrial cost engineering workstation with a CAD model and manufactured components"
-            width="1536"
-            height="1024"
-          />
+
+          <ul className="home-hero-highlights" aria-label="Key program highlights">
+            {HERO_HIGHLIGHTS.map((item) => (
+              <li key={item}>
+                <span className="highlight-check" aria-hidden="true">
+                  <svg viewBox="0 0 20 20">
+                    <circle cx="10" cy="10" r="9" />
+                    <path d="M6.5 10.2 8.9 12.6 13.7 7.6" />
+                  </svg>
+                </span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+
+          <div className="home-hero-dots" role="tablist" aria-label="Hero slides">
+            {HERO_SLIDES.map((s, idx) => (
+              <button
+                key={s.id}
+                type="button"
+                role="tab"
+                aria-selected={idx === activeSlide}
+                aria-label={`Show slide ${idx + 1}`}
+                className={`home-hero-dot${idx === activeSlide ? ' is-active' : ''}`}
+                onClick={() => setActiveSlide(idx)}
+              />
+            ))}
+          </div>
+
+          <div className="home-hero-stats" aria-label="iCost Academy impact">
+            {HERO_STATS.map((stat) => (
+              <div key={stat.label} className="home-hero-stat">
+                <div className="home-hero-stat-top">
+                  <HeroStatIcon type={stat.icon} />
+                  <strong>{stat.value}</strong>
+                </div>
+                <span>{stat.label}</span>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
+      <div className="page home-page-body">
       <section className="audience-section">
         <div className="audience-card">
           <div className="audience-title">
@@ -484,6 +600,7 @@ export default function Home() {
           </ActionLink>
         </div>
       </section>
+      </div>
     </main>
   )
 }
