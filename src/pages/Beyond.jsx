@@ -16,42 +16,42 @@ const MENTORSHIP_TAGS = [
 
 const FOCUS_CARDS = [
   {
-    code: '01 · FOCUS',
+    code: '01',
     title: 'Executive Communication',
     summary:
       'Present technical analysis with clarity, confidence and commercial relevance.',
     icon: 'chat',
   },
   {
-    code: '02 · FOCUS',
+    code: '02',
     title: 'Interview & Career',
     summary:
       'Resume, LinkedIn branding, mock interviews and role-transition strategy.',
     icon: 'briefcase',
   },
   {
-    code: '03 · FOCUS',
+    code: '03',
     title: 'Negotiation & Influence',
     summary:
       'Move from analysis to commercial impact and stakeholder alignment.',
     icon: 'scale',
   },
   {
-    code: '04 · FOCUS',
+    code: '04',
     title: 'Business Understanding',
     summary:
       'Finance fundamentals, profitability, commercial awareness, strategy and value creation.',
     icon: 'trend',
   },
   {
-    code: '05 · FOCUS',
+    code: '05',
     title: 'Personal Branding',
     summary:
       'Professional identity, networking, industry visibility and individual development planning.',
     icon: 'person',
   },
   {
-    code: '06 · FOCUS',
+    code: '06',
     title: 'Leadership Development',
     summary:
       'Team leadership, accountability, decision-making and cross-functional collaboration.',
@@ -143,7 +143,7 @@ export default function Beyond() {
                   <path d="M9.5 13.5 8 21l4-2 4 2-1.5-7.5" />
                 </svg>
               </span>
-              <span className="mech-pill-tag">06 · CAREER MENTORSHIP</span>
+              <span className="mech-pill-tag">CAREER MENTORSHIP</span>
             </div>
             <h2>Beyond Technical</h2>
             <p className="mech-group-desc">

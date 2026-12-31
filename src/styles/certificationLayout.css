@@ -32,7 +32,7 @@
   grid-template-rows: 1fr auto;
   min-height: clamp(650px, 43.2vw, 850px);
   background-size: cover;
-  background-position: center 15%;
+  background-position: center 55%;
   padding-bottom: 20px;
 }
 .icost-architecture .carousel-overlay {
