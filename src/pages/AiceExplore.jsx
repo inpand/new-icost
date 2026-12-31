@@ -1,4 +1,5 @@
-import { useState } from 'react'
+import '../styles/aiceExplore.css'
+import { useState, useLayoutEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowIcon } from '../components/Icons'
 
@@ -310,6 +311,17 @@ const INTEREST_OPTIONS = [
 ]
 
 export default function AiceExplore() {
+  const page = useRef(null)
+  useLayoutEffect(() => {
+    const header = document.querySelector('.site-header')
+    if (!header) return
+    const observer = new ResizeObserver(() => {
+      page.current?.style.setProperty('--site-header-height', header.offsetHeight + 'px')
+    })
+    observer.observe(header)
+    return () => observer.disconnect()
+  }, [])
+
   const [form, setForm] = useState({
     name: '',
     email: '',
@@ -329,20 +341,23 @@ export default function AiceExplore() {
   }
 
   return (
-    <main id="aice-explore" className="iai-page">
+    <main ref={page} id="aice-explore" className="icost-ai-page">
       <section className="iai-hero-section">
-        <div className="iai-container iai-hero-grid">
-          <div className="iai-hero-copy">
+        <div className="iai-container">
+          <div className="iai-hero-content">
             <span className="iai-hero-eyebrow">
               iCost AI · Flagship Professional Membership
             </span>
-            <h1>Engineer cost intelligence. Lead the AI transformation.</h1>
-            <p className="iai-hero-lead">
+            <h1 className="iai-hero-heading">
+              Engineer cost intelligence.<br />
+              <span className="iai-hero-accent">Lead the AI transformation.</span>
+            </h1>
+            <p className="iai-hero-desc">
               Move beyond prompts. Build auditable cost models, connected
               manufacturing intelligence and intelligent workflows that support
               real business decisions.
             </p>
-            <div className="iai-hero-actions">
+            <div className="iai-hero-ctas">
               <a href="#iai-apply" className="iai-btn-primary">
                 Join founding cohort priority list <ArrowIcon />
               </a>
@@ -350,55 +365,57 @@ export default function AiceExplore() {
                 Explore the syllabus <ArrowIcon />
               </a>
             </div>
-            <p className="iai-hero-footnote">
+            <p className="iai-hero-note">
               Proposed founding cohort · Launch schedule and membership terms to
               be confirmed.
             </p>
           </div>
-
-          <aside
-            className="iai-overview-panel"
-            aria-labelledby="iai-overview-title"
-          >
-            <span className="iai-overview-eyebrow">
-              Your next professional advantage
-            </span>
-            <h2 id="iai-overview-title">
-              From cost engineer to AI-enabled decision maker.
-            </h2>
-            <div className="iai-overview-metrics">
-              <div>
-                <strong>20</strong>
-                <span>Integrated modules</span>
-              </div>
-              <div>
-                <strong>6 months</strong>
-                <span>Structured mentorship</span>
-              </div>
-              <div>
-                <strong>12 months</strong>
-                <span>Proposed membership</span>
-              </div>
-            </div>
-            <p className="iai-overview-topics">
-              Generative AI · Machine Learning · Digital Thread · Digital Twin ·
-              Agentic AI · Advanced Costing
-            </p>
-            <p className="iai-overview-closing">
-              Think Engineering. Work with AI. Create Value.
-            </p>
-          </aside>
         </div>
       </section>
 
-      <nav className="iai-subnav" aria-label="iCost AI page sections">
-        <div className="iai-container iai-subnav-inner">
+      <div className="iai-container iai-overview">
+        <aside
+          className="iai-hero-panel"
+          aria-labelledby="iai-overview-title"
+        >
+          <span className="iai-overview-eyebrow">
+            Your next professional advantage
+          </span>
+          <h2 className="iai-panel-heading" id="iai-overview-title">
+            From cost engineer to AI-enabled decision maker.
+          </h2>
+          <div className="iai-metrics-grid">
+            <div className="iai-metric">
+              <strong>20</strong>
+              <span>Integrated modules</span>
+            </div>
+            <div className="iai-metric">
+              <strong>6 months</strong>
+              <span>Structured mentorship</span>
+            </div>
+            <div className="iai-metric">
+              <strong>12 months</strong>
+              <span>Proposed membership</span>
+            </div>
+          </div>
+          <p className="iai-tech-stack">
+            Generative AI · Machine Learning · Digital Thread · Digital Twin ·
+            Agentic AI · Advanced Costing
+          </p>
+          <p className="iai-overview-closing">
+            Think Engineering. Work with AI. Create Value.
+          </p>
+        </aside>
+      </div>
+
+      <nav className="iai-section-nav" aria-label="iCost AI page sections">
+        <div className="iai-container iai-section-nav-inner">
           <a href="#iai-why">Why iCost AI</a>
           <a href="#iai-curriculum">Curriculum</a>
           <a href="#iai-applications">Applications</a>
           <a href="#iai-membership">Membership</a>
           <a href="#iai-faq">FAQs</a>
-          <a href="#iai-apply">Enquire Now</a>
+          <a href="#iai-apply" className="iai-nav-cta">Enquire Now</a>
         </div>
       </nav>
 
@@ -406,7 +423,7 @@ export default function AiceExplore() {
         <div className="iai-container">
           <div className="iai-section-head">
             <span className="iai-eyebrow">THE COMPETITIVE ADVANTAGE</span>
-            <h2>The advantage is not AI alone.</h2>
+            <h2 className="iai-section-heading">The advantage is not AI alone.</h2>
             <p>
               It is the ability to combine AI with engineering judgment, trusted
               data and commercial expertise.
@@ -415,7 +432,7 @@ export default function AiceExplore() {
           <div className="iai-cards-grid iai-cards-3">
             {ADVANTAGE_CARDS.map((card) => (
               <article key={card.num} className="iai-card">
-                <span className="iai-card-tag">{card.num}</span>
+                <span className="iai-card-num">{card.num}</span>
                 <h3>{card.title}</h3>
                 <p>{card.body}</p>
               </article>
@@ -423,11 +440,11 @@ export default function AiceExplore() {
           </div>
 
           <div className="iai-subsection">
-            <h2 className="iai-subheading">Who should join?</h2>
+            <h2 className="iai-section-heading">Who should join?</h2>
             <div className="iai-cards-grid iai-cards-3">
               {WHO_SHOULD_JOIN.map((card) => (
                 <article key={card.num} className="iai-card">
-                  <span className="iai-card-tag">{card.num}</span>
+                  <span className="iai-card-num">{card.num}</span>
                   <h3>{card.title}</h3>
                   <p>{card.body}</p>
                 </article>
@@ -446,7 +463,7 @@ export default function AiceExplore() {
         <div className="iai-container">
           <div className="iai-section-head">
             <span className="iai-eyebrow">20 MODULES · 4 TRACKS</span>
-            <h2>Four integrated learning tracks.</h2>
+            <h2 className="iai-section-heading">Four integrated learning tracks.</h2>
             <p>
               An enterprise-oriented syllabus spanning foundational AI, advanced
               costing, connected manufacturing and responsible deployment.
@@ -456,19 +473,20 @@ export default function AiceExplore() {
 
           <div className="iai-tracks-stack">
             {CURRICULUM_TRACKS.map((track) => (
-              <div key={track.num} className="iai-track-block">
-                <div className="iai-track-head">
-                  <span className="iai-track-badge">TRACK {track.num}</span>
+              <div key={track.num} className="iai-track">
+                <div className="iai-track-header">
+                  <span className="iai-track-label">TRACK {track.num}</span>
                   <h3>{track.title}</h3>
                 </div>
                 <div className="iai-module-grid">
                   {track.modules.map((mod) => (
                     <article key={mod.code} className="iai-module-card">
-                      <span className="iai-module-code">{mod.code}</span>
+                      <span className="iai-card-num">{mod.code}</span>
                       <h4>{mod.title}</h4>
                       <p>{mod.desc}</p>
                       <div className="iai-module-output">
-                        <span>PRACTICAL OUTPUT:</span> {mod.output}
+                        <b>Practical output</b>
+                        <span>{mod.output}</span>
                       </div>
                     </article>
                   ))}
@@ -483,7 +501,7 @@ export default function AiceExplore() {
         <div className="iai-container">
           <div className="iai-section-head">
             <span className="iai-eyebrow">WHAT YOU WILL BUILD</span>
-            <h2>What will you be able to do with AI?</h2>
+            <h2 className="iai-section-heading">What will you be able to do with AI?</h2>
             <p>
               Build transferable AI capabilities across cost engineering
               workflows. Commodity-specific specialisation is outside the
@@ -493,7 +511,7 @@ export default function AiceExplore() {
           <div className="iai-cards-grid iai-cards-3">
             {APPLICATION_CARDS.map((card) => (
               <article key={card.tag} className="iai-card">
-                <span className="iai-card-tag">{card.tag}</span>
+                <span className="iai-card-num">{card.tag}</span>
                 <h3>{card.title}</h3>
                 <p>{card.body}</p>
               </article>
@@ -506,7 +524,7 @@ export default function AiceExplore() {
         <div className="iai-container">
           <div className="iai-section-head">
             <span className="iai-eyebrow">MEMBERSHIP STRUCTURE</span>
-            <h2>One membership. Continuous development.</h2>
+            <h2 className="iai-section-heading">One membership. Continuous development.</h2>
             <p>
               Proposed AI Professional membership for the founding cohort. One
               offering at launch, with future tiers subject to demand.
@@ -515,7 +533,7 @@ export default function AiceExplore() {
           <div className="iai-cards-grid iai-cards-4">
             {MEMBERSHIP_TIMELINE.map((item) => (
               <article key={item.tag} className="iai-card">
-                <span className="iai-card-tag">{item.tag}</span>
+                <span className="iai-card-num">{item.tag}</span>
                 <h3>{item.title}</h3>
                 <p>{item.body}</p>
               </article>
@@ -523,11 +541,11 @@ export default function AiceExplore() {
           </div>
 
           <div className="iai-subsection">
-            <h3 className="iai-subheading-sm">Proposed membership benefits</h3>
+            <h3 className="iai-subsection-heading">Proposed membership benefits</h3>
             <div className="iai-cards-grid iai-cards-3">
               {MEMBERSHIP_BENEFITS.map((item) => (
                 <article key={item.tag} className="iai-card">
-                  <span className="iai-card-tag">{item.tag}</span>
+                  <span className="iai-card-num">{item.tag}</span>
                   <h3>{item.title}</h3>
                   <p>{item.body}</p>
                 </article>
@@ -543,11 +561,11 @@ export default function AiceExplore() {
       </section>
 
       <section id="iai-validation" className="iai-section iai-section--dark">
-        <div className="iai-container iai-validation-inner">
+        <div className="iai-container iai-dark-inner">
           <span className="iai-eyebrow iai-eyebrow--light">
             COMPETENCY VALIDATION
           </span>
-          <h2>Demonstrate competency, not just AI usage.</h2>
+          <h2 className="iai-section-heading">Demonstrate competency, not just AI usage.</h2>
           <p>
             Build an end-to-end costing solution using authorised or synthetic
             data. Document assumptions, source provenance, formula tests,
@@ -568,7 +586,7 @@ export default function AiceExplore() {
         <div className="iai-container">
           <div className="iai-section-head">
             <span className="iai-eyebrow">COMMON QUESTIONS</span>
-            <h2>AI membership FAQs</h2>
+            <h2 className="iai-section-heading">AI membership FAQs</h2>
           </div>
           <div className="iai-faq-grid">
             {FAQS.map((item) => (
@@ -582,82 +600,84 @@ export default function AiceExplore() {
       </section>
 
       <section id="iai-apply" className="iai-section iai-section--alt">
-        <div className="iai-container iai-apply-grid">
-          <div className="iai-apply-info">
-            <span className="iai-eyebrow">FOUNDING COHORT</span>
-            <h2>Become a founding member</h2>
-            <p>
-              Register your interest in iCost AI Professional. Share your
-              background and preferred application area to request membership
-              details.
-            </p>
-            <p className="iai-apply-note">
-              This is an enquiry, not a confirmed admission or payment
-              commitment.
-            </p>
-            <article className="iai-card iai-apply-card">
-              <span className="iai-card-tag">CONTINUOUS LEARNING</span>
-              <h3>Built for professional evolution.</h3>
+        <div className="iai-container">
+          <span className="iai-eyebrow">FOUNDING COHORT</span>
+          <h2 className="iai-section-heading">Become a founding member</h2>
+          <div className="iai-apply-grid">
+            <div className="iai-apply-desc">
               <p>
-                Proposed updates, masterclasses and new use cases as industrial
-                AI practices mature.
+                Register your interest in iCost AI Professional. Share your
+                background and preferred application area to request membership
+                details.
               </p>
-            </article>
-          </div>
+              <p className="iai-apply-note">
+                This is an enquiry, not a confirmed admission or payment
+                commitment.
+              </p>
+              <article className="iai-card iai-apply-card">
+                <span className="iai-card-num">CONTINUOUS LEARNING</span>
+                <h3>Built for professional evolution.</h3>
+                <p>
+                  Proposed updates, masterclasses and new use cases as industrial
+                  AI practices mature.
+                </p>
+              </article>
+            </div>
 
-          <form className="iai-apply-form" onSubmit={handleSubmit}>
-            <label>
-              <span>Name</span>
-              <input
-                type="text"
-                required
-                value={form.name}
-                onChange={(e) => setForm({ ...form, name: e.target.value })}
-                placeholder="Your full name"
-              />
-            </label>
-            <label>
-              <span>Email</span>
-              <input
-                type="email"
-                required
-                value={form.email}
-                onChange={(e) => setForm({ ...form, email: e.target.value })}
-                placeholder="you@company.com"
-              />
-            </label>
-            <label>
-              <span>Primary interest</span>
-              <select
-                value={form.interest}
-                onChange={(e) =>
-                  setForm({ ...form, interest: e.target.value })
-                }
-              >
-                {INTEREST_OPTIONS.map((opt) => (
-                  <option key={opt} value={opt}>
-                    {opt}
-                  </option>
-                ))}
-              </select>
-            </label>
-            <label>
-              <span>Experience and learning goals</span>
-              <textarea
-                rows={4}
-                value={form.goals}
-                onChange={(e) => setForm({ ...form, goals: e.target.value })}
-                placeholder="Share your background and what you want to achieve"
-              />
-            </label>
-            <button type="submit" className="iai-submit-btn">
-              Prepare membership enquiry <ArrowIcon />
-            </button>
-            <p className="iai-form-helper">
-              Opens your email application. Send the prepared message to complete
-              your enquiry.
-            </p>
-          </form>
+            <form className="iai-form" onSubmit={handleSubmit}>
+              <label>
+                <span>Name</span>
+                <input
+                  type="text"
+                  required
+                  value={form.name}
+                  onChange={(e) => setForm({ ...form, name: e.target.value })}
+                  placeholder="Your full name"
+                />
+              </label>
+              <label>
+                <span>Email</span>
+                <input
+                  type="email"
+                  required
+                  value={form.email}
+                  onChange={(e) => setForm({ ...form, email: e.target.value })}
+                  placeholder="you@company.com"
+                />
+              </label>
+              <label>
+                <span>Primary interest</span>
+                <select
+                  value={form.interest}
+                  onChange={(e) =>
+                    setForm({ ...form, interest: e.target.value })
+                  }
+                >
+                  {INTEREST_OPTIONS.map((opt) => (
+                    <option key={opt} value={opt}>
+                      {opt}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                <span>Experience and learning goals</span>
+                <textarea
+                  rows={4}
+                  value={form.goals}
+                  onChange={(e) => setForm({ ...form, goals: e.target.value })}
+                  placeholder="Share your background and what you want to achieve"
+                />
+              </label>
+              <button type="submit" className="iai-submit-btn">
+                Prepare membership enquiry <ArrowIcon />
+              </button>
+              <p className="iai-note">
+                Opens your email application. Send the prepared message to complete
+                your enquiry.
+              </p>
+            </form>
+          </div>
         </div>
       </section>
     </main>

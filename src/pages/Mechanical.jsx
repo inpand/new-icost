@@ -188,11 +188,6 @@ export default function Mechanical() {
             Choose a learning pathway and expand each track to discover
             practical modules and outcomes.
           </p>
-          <div className="mech-pathway-tabs" role="tablist" aria-label="Learning pathway">
-            <span className="mech-pathway-tab is-active" role="tab" aria-selected="true">
-              Mechanical
-            </span>
-          </div>
         </div>
 
         <div className="mech-tracks-grid">
