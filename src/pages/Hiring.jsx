@@ -4,6 +4,21 @@ import Banner from '../components/Banner'
 import Breadcrumb from '../components/Breadcrumb'
 import SectionHeading from '../components/SectionHeading'
 import ActionLink from '../components/ActionLink'
+import { OfferCard } from '../components/CorporateOffer'
+
+const hiringOffer = {
+  code: 'C03',
+  label: 'C03 \u00b7 Corporate Service',
+  status: 'By enquiry',
+  title: 'Technical Talent & Workforce Solutions',
+  description: 'Role mapping, technical screening, interview support and new-hire readiness.',
+  duration: '2\u20136 weeks / customized',
+  detailLabel: 'Deliverables',
+  detail: 'Candidate evaluation reports and onboarding recommendations.',
+  outcome: 'Better-informed hiring and technical readiness.',
+  note: 'Proposed indicative rate \u00b7 Request quote',
+}
+
 export default function Hiring() {
   return (
     <main id="hiring" className="page">
@@ -12,53 +27,29 @@ export default function Hiring() {
         <span> / </span>
         <span>Technical Hiring Support</span>
       </Breadcrumb>
-      <Banner>
-        <div className="page-intro">
-          <h1>Evaluate technical candidates with confidence</h1>
-          <p>
-            Specialist assessment support aligned with the competencies required
-            for each role.
-          </p>
-          <div className="actions">
-            <ActionLink
-              to="/contact"
-              variant="primary"
-              category={'Technical Hiring Support Enquiry'}
-            >
-              Request scope and pricing
-            </ActionLink>
+      <div className="training-intro">
+        <Banner>
+          <div className="page-intro">
+            <h1>Evaluate technical candidates with confidence</h1>
+            <p>
+              Specialist assessment support aligned with the competencies required
+              for each role.
+            </p>
+            <div className="actions">
+              <ActionLink
+                to="/contact"
+                variant="primary"
+                category={'Technical Hiring Support Enquiry'}
+              >
+                Request scope and pricing
+              </ActionLink>
+            </div>
           </div>
+        </Banner>
+        <div className="training-service">
+          <OfferCard offer={hiringOffer} category="Technical Hiring Support Enquiry" />
         </div>
-      </Banner>
-      <section className="section ">
-        <SectionHeading>
-          <h2>Solution coverage</h2>
-        </SectionHeading>
-        <div className="line-list">
-          <article>
-            <h3>Role and competency mapping</h3>
-            <p>
-              Define technical skills and responsibilities against the role
-              requirements.
-            </p>
-          </article>
-          <article>
-            <h3>Technical resume screening</h3>
-            <p>Review relevant candidate experience against agreed criteria.</p>
-          </article>
-          <article>
-            <h3>Technical assessment and interview</h3>
-            <p>
-              Evaluate manufacturing knowledge, costing capability and
-              problem-solving.
-            </p>
-          </article>
-          <article>
-            <h3>Candidate evaluation</h3>
-            <p>Document role-relevant strengths, gaps and readiness.</p>
-          </article>
-        </div>
-      </section>
+      </div>
       <section className="section ">
         <SectionHeading>
           <h2>Engagement deliverables</h2>

@@ -1,12 +1,12 @@
 import {
   ArrowIcon,
-  EducationIcon,
   UserIcon,
   GearIcon,
   TargetIcon,
   PartnershipIcon,
 } from '../components/Icons'
 import { Link } from 'react-router-dom'
+import CorporateServices from '../components/CorporateServices'
 import Banner from '../components/Banner'
 import Breadcrumb from '../components/Breadcrumb'
 import SectionHeading from '../components/SectionHeading'
@@ -45,52 +45,7 @@ export default function Corporate() {
           />
         </div>
       </Banner>
-      <section className="section ">
-        <SectionHeading>
-          <h2>Three ways to support your organization</h2>
-          <p>
-            Choose the service based on your business needs, team skills and
-            workforce requirements.
-          </p>
-        </SectionHeading>
-        <div className="grid grid-3">
-          <Link to="/corporate-training" className="card clickable">
-            <div className="icon">
-              <EducationIcon />
-            </div>
-            <h3>Corporate Training</h3>
-            <p>Build focused technical competency in teams.</p>
-            <span className="link">
-              Explore solution <ArrowIcon />
-            </span>
-          </Link>
-          <Link to="/capability" className="card clickable">
-            <div className="icon">
-              <TargetIcon />
-            </div>
-            <h3>Capability Development</h3>
-            <p>
-              Develop sustainable internal cost engineering methods and
-              expertise.
-            </p>
-            <span className="link">
-              Explore solution <ArrowIcon />
-            </span>
-          </Link>
-          <Link to="/hiring" className="card clickable">
-            <div className="icon">
-              <UserIcon />
-            </div>
-            <h3>Technical Hiring Support</h3>
-            <p>
-              Assess candidates against role-specific technical requirements.
-            </p>
-            <span className="link">
-              Explore solution <ArrowIcon />
-            </span>
-          </Link>
-        </div>
-      </section>
+      <CorporateServices />
       <section className="section ">
         <SectionHeading>
           <h2>Who we work with</h2>
