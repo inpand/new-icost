@@ -1,0 +1,164 @@
+.about-hero-graphic {
+  position:relative;
+  container-type:inline-size;
+  width:min(100%,730px,calc(68svh * 1165 / 945));
+  justify-self:center;
+}
+.about-hero-graphic img {
+  display:block;
+  width:100%;
+  height:auto;
+}
+.about-graphic-descriptions {
+  position:absolute;
+  top:0;
+  right:0;
+  bottom:0;
+  left:0;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+.about-graphic-descriptions li {
+  position:absolute;
+  inset-inline-start:70.8%;
+  box-sizing:border-box;
+  width:27.5%;
+  height:10.5%;
+  display:flex;
+  align-items:center;
+  padding-inline:.45cqw 2.5cqw;
+  background:linear-gradient(#edf4fb,#d1e2ee);
+  clip-path:polygon(0 0,100% 0,calc(100% - 2.3cqw) 100%,0 100%);
+  color:#0a1930;
+  font-size:1.62cqw;
+  line-height:1.12;
+  text-wrap:balance;
+}
+.about-graphic-descriptions li:nth-child(1) {
+  top:2.8%;
+}
+.about-graphic-descriptions li:nth-child(2) {
+  top:19%;
+}
+.about-graphic-descriptions li:nth-child(3) {
+  top:35.1%;
+}
+.about-graphic-descriptions li:nth-child(4) {
+  top:50.8%;
+  inset-inline-start:72%;
+  width:26.3%;
+}
+
+#about [id] { scroll-margin-top: 100px; }
+.about-banner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(122deg, #1b1564, #14245c 59%, #103591);
+  color: white;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: 90svh;
+  padding-bottom: 24px;
+}
+.about-banner-inner {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.15fr);
+  gap: clamp(20px,3vw,48px);
+  width: min(100%,1380px);
+  padding: clamp(24px,4vh,48px) clamp(20px,4vw,56px);
+  margin: auto;
+  align-items: center;
+}
+.about-banner-photo {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  mask-image: linear-gradient(90deg, transparent 8%, #0003 34%, #000e 66%, #000c 90%, #0004),
+    linear-gradient(0deg, transparent, #0006 16%, black 40%);
+  mask-composite: intersect;
+}
+.about-banner-copy > strong { font-size: 14px; }
+.about-banner h1 {
+  margin: 10px 0 20px;
+  color: white;
+  font: 700 clamp(32px,3.5vw,48px)/1.1 Outfit, sans-serif;
+  letter-spacing: -.02em;
+}
+.about-banner p {
+  color: white;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+.about-banner-links, .about-banner-dots {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+.about-banner-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #1b1564;
+  background: white;
+  border: 1px solid white;
+  border-radius: 8px;
+  padding: 13px 24px;
+  font-weight: 600;
+}
+.about-banner-links a:first-child::before,
+.about-banner-links a + a::after { content: '\2192'; }
+.about-banner-links a + a { color: white; background: transparent; }
+.about-banner-links a:hover { transform: translateY(-2px); }
+.about-banner-dots { margin-top: 26px; gap: 10px; }
+.about-banner-dots button {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border-radius: 20px;
+  background: #ffffff59;
+  border: 1px solid #ffffff73;
+  transition: width .35s;
+}
+.about-banner-dots button[aria-pressed=true] {
+  width: 32px;
+  background: #29abe3;
+  border-color: #29abe3;
+  box-shadow: 0 0 12px #29abe2bf;
+}
+.about-banner-stats {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 24px;
+  width: min(94%,740px);
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.4;
+  text-shadow: 0 1px 4px #000;
+}
+.about-banner-stats strong {
+  display: block;
+  font-size: clamp(26px,2.2vw,34px);
+  font-weight: 750;
+}
+.about-banner-stats svg { color: #38bdf8; margin-right: 5px; }
+@media (max-width: 800px) {
+  .about-banner-inner { grid-template-columns: 1fr; }
+  .about-banner-stats { grid-template-columns: repeat(2,1fr); gap: 16px; }
+  .about-banner-photo { opacity: .4; }
+  .about-banner p { font-size: 16px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .about-banner h1, .about-banner-photo, .about-hero-graphic { animation: about-fade .6s ease; }
+  @keyframes about-fade { from { opacity: 0; } }
+}
