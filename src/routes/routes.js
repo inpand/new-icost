@@ -9,6 +9,7 @@ const Electronics = lazy(() => import('../pages/Electronics'))
 const Electromechanical = lazy(() => import('../pages/Electromechanical'))
 const Beyond = lazy(() => import('../pages/Beyond'))
 const AICE = lazy(() => import('../pages/AICE'))
+const AiceExplore = lazy(() => import('../pages/AiceExplore'))
 const Certifications = lazy(() => import('../pages/Certifications'))
 const CEA = lazy(() => import('../pages/CEA'))
 const CEP = lazy(() => import('../pages/CEP'))
@@ -71,6 +72,12 @@ export const routes = [
     title: 'AICE™ — AI-Enabled Cost Engineering',
     parent: '/services',
     Page: AICE,
+  },
+  {
+    path: '/aice/explore',
+    title: 'iCost AI | AI-Enabled Cost Engineering Membership',
+    parent: '/services',
+    Page: AiceExplore,
   },
   {
     path: '/certifications',
