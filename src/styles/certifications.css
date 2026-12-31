@@ -1,0 +1,575 @@
+.icost-architecture {
+  --navy: #14245c; --navy-deep: #0f172a; --blue: #0b4eae;
+  --ink: #1e293b; --muted: #475569; --line: #d7e1eb;
+  --soft: #f7f9fc; --accent: #60a5fa;
+  color: var(--ink); background: #fff;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px; line-height: 1.6; font-weight: 400;
+  padding-top: 0;
+  padding-bottom: 48px;
+  -webkit-font-smoothing: antialiased;
+}
+.icost-architecture section[id] { scroll-margin-top: 90px; }
+.icost-architecture :is(h1,h2,h3,h4,p,ul) { margin: 0; }
+.icost-architecture .wrap { margin: 0 auto; }
+.icost-architecture .masthead { border-bottom: 1px solid var(--line); }
+.icost-architecture .masthead-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-top: 23px; padding-bottom: 23px; }
+.icost-architecture .brand { display: flex; flex-direction: column; gap: 0; }
+.icost-architecture .brand-name { color: var(--navy-deep); font-size: 25px; font-weight: 600; letter-spacing: -1.2px; line-height: 1.15; }
+.icost-architecture .brand-school { color: var(--muted); font-size: 12px; letter-spacing: .03em; }
+.icost-architecture .tagline { color: var(--navy); font-size: 13px; letter-spacing: .025em; }
+.icost-architecture .intro { padding-top: 45px; padding-bottom: 30px; text-align: center; }
+.icost-architecture .intro h1 { color: var(--navy-deep); font-size: clamp(30px, 4vw, 49px); font-weight: 350; line-height: 1.15; letter-spacing: -1.5px; }
+.icost-architecture .intro p { color: var(--muted); max-width: 680px; margin: 12px auto 0; font-size: 16px; }
+.icost-architecture .programs { padding-bottom: 45px; }
+.icost-architecture .stage { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04); }
+.icost-architecture .stage-head { background: var(--academy-banner-gradient); color: white; padding: 20px 26px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.icost-architecture .level { display: block; font-size: 11px; letter-spacing: .135em; font-weight: 600; text-transform: uppercase; color: #a4e1ff; margin-bottom: 4px; }
+.icost-architecture .stage-head h2 { color: #fff; font-size: clamp(19px, 2.6vw, 26px); line-height: 1.23; font-weight: 400; letter-spacing: -.4px; }
+.icost-architecture .code { font-weight: 650; }
+.icost-architecture .duration { flex-shrink: 0; text-align: right; border-left: 1px solid #57718a; padding-left: 20px; line-height: 1.1; }
+.icost-architecture .duration strong { display: block; font-size: 29px; font-weight: 800; }
+.icost-architecture .duration span { display: block; margin-top: 4px; font-size: 11px; color: #d5e1ec; text-transform: uppercase; letter-spacing: .12em; }
+.icost-architecture .stage-body { padding: 22px 26px; }
+.icost-architecture .summary { color: var(--muted); font-size: 14px; }
+.icost-architecture .foundation-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; margin-top: 17px; }
+.icost-architecture .mini { border-left: 2px solid #aac0d3; padding-left: 13px; }
+.icost-architecture .mini h3 { font-weight: 600; color: var(--navy); font-size: 14px; margin-bottom: 4px; }
+.icost-architecture .mini p { color: var(--muted); font-size: 13px; line-height: 1.55; }
+.icost-architecture .outcome { background: var(--soft); color: var(--navy); padding: 12px 25px; border-top: 1px solid var(--line); font-size: 13px; }
+.icost-architecture .outcome strong { font-weight: 650; }
+.icost-architecture .connector { height: 42px; position: relative; display: flex; justify-content: center; align-items: center; color: var(--muted); }
+.icost-architecture .connector:before { content: ""; position: absolute; left: 50%; top: 0; height: 100%; border-left: 1px solid var(--accent); }
+.icost-architecture .connector:after { content: ""; width: 7px; height: 7px; transform: rotate(45deg); border-right: 1px solid var(--accent); border-bottom: 1px solid var(--accent); position: absolute; bottom: 2px; left: calc(50% - 3px); }
+.icost-architecture .connector span { background: white; position: relative; padding: 0 10px; font-size: 11px; letter-spacing: .03em; }
+.icost-architecture .specializations { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; padding-top: 17px; }
+.icost-architecture .specialization { display: flex; flex-direction: column; min-width: 0; padding: 19px; border: 1px solid var(--line); border-top: 3px solid var(--blue); border-radius: 7px; background: #fff; }
+.icost-architecture .spec-code { font-size: 22px; font-weight: 600; letter-spacing: -.5px; color: var(--navy); line-height: 1.2; }
+.icost-architecture .specialization h3 { font-weight: 500; font-size: 17px; color: var(--navy); line-height: 1.3; margin-top: 5px; }
+.icost-architecture .spec-time { margin-top: 8px; color: var(--muted); font-size: 12px; }
+.icost-architecture .specialization ul, .pillar ul { list-style: none; padding: 0; font-size: 13px; color: var(--muted); line-height: 1.5; margin-top: 13px; }
+.icost-architecture :is(.specialization,.pillar) li { position: relative; padding-left: 13px; margin: 6px 0; }
+.icost-architecture :is(.specialization,.pillar) li:before { content: ""; position: absolute; left: 0; top: .67em; width: 5px; height: 5px; background: #92a9be; border-radius: 50%; }
+.icost-architecture .spec-path { border-top: 1px solid var(--line); margin-top: auto; padding-top: 12px; color: var(--navy); font-size: 12px; font-weight: 500; }
+.icost-architecture .specialization ul { margin-bottom: 19px; }
+.icost-architecture .pillars { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; margin-top: 17px; }
+.icost-architecture .pillar { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 19px; }
+.icost-architecture .pillar h3 { color: var(--navy); font-size: 16px; font-weight: 600; line-height: 1.3; }
+.icost-architecture .pillar .sub { color: var(--muted); font-size: 12px; margin-top: 6px; }
+.icost-architecture .section-separator { display: flex; align-items: center; gap: 14px; margin: 27px 0 16px; color: var(--muted); font-size: 11px; letter-spacing: .10em; text-transform: uppercase; font-weight: 600; }
+.icost-architecture .section-separator:before,.icost-architecture .section-separator:after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.icost-architecture .phase-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0; margin-top: 17px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.icost-architecture .phase { padding: 18px 20px; background: #f7f9fc; }
+.icost-architecture .phase + .phase { border-left: 1px solid var(--line); background: #edf3f9; }
+.icost-architecture .phase-label { font-size: 11px; font-weight: 600; letter-spacing: .10em; text-transform: uppercase; color: var(--blue); }
+.icost-architecture .phase h3 { font-size: 19px; font-weight: 500; color: var(--navy); margin: 4px 0 6px; }
+.icost-architecture .phase p { color: var(--muted); font-size: 13px; line-height: 1.55; }
+.icost-architecture .diploma { display: flex; gap: 20px; justify-content: space-between; align-items: center; padding: 23px 26px; border: 1px dashed #9db1c6; border-radius: 10px; margin-top: 17px; background: var(--soft); }
+.icost-architecture .diploma h2 { color: var(--navy); font-size: 23px; font-weight: 400; letter-spacing: -.4px; line-height: 1.3; }
+.icost-architecture .diploma p { color: var(--muted); font-size: 13px; margin-top: 4px; }
+.icost-architecture .status { flex-shrink: 0; border: 1px solid #aabdd0; border-radius: 4px; color: var(--navy); font-size: 12px; font-weight: 600; padding: 7px 12px; }
+.icost-architecture .footer { border-top: 1px solid var(--line); }
+.icost-architecture .footer-inner { display: flex; gap: 18px; justify-content: space-between; padding-top: 19px; padding-bottom: 22px; color: var(--muted); font-size: 11px; }
+@media (max-width: 800px) {
+  .icost-architecture .wrap { padding-left: 18px; padding-right: 18px; }
+  .icost-architecture .intro { padding-top: 29px; padding-bottom: 23px; }
+  .icost-architecture .intro h1 { letter-spacing: -.8px; }
+  .icost-architecture .intro p { font-size: 14px; }
+  .icost-architecture .stage-head { padding: 17px 18px; }
+  .icost-architecture .stage-body { padding: 18px; }
+  .icost-architecture .foundation-grid, .icost-architecture .specializations, .icost-architecture .pillars { grid-template-columns: 1fr; gap: 12px; }
+  .icost-architecture .outcome { padding: 12px 18px; }
+  .icost-architecture .diploma { padding: 18px; }
+  .icost-architecture .tagline { font-size: 11px; text-align: right; }
+}
+@media (max-width: 420px) {
+  .icost-architecture .wrap { padding-left: 12px; padding-right: 12px; }
+  .icost-architecture .masthead-inner { align-items: flex-start; }
+  .icost-architecture .brand-name { font-size: 22px; }
+  .icost-architecture .brand-school { font-size: 10px; }
+  .icost-architecture .tagline { max-width: 95px; }
+  .icost-architecture .stage-head { gap: 10px; padding: 16px 14px; }
+  .icost-architecture .stage-head h2 { font-size: 18px; }
+  .icost-architecture .duration { padding-left: 12px; }
+  .icost-architecture .duration strong { font-size: 25px; }
+  .icost-architecture .stage-body { padding: 14px; }
+  .icost-architecture .phase-grid { grid-template-columns: 1fr; }
+  .icost-architecture .phase + .phase { border-left: none; border-top: 1px solid var(--line); }
+  .icost-architecture .diploma { flex-wrap: wrap; gap: 12px; }
+  .icost-architecture .diploma h2 { font-size: 20px; }
+  .icost-architecture .footer-inner { flex-direction: column; gap: 5px; }
+}
+@media print {
+  @page { size: A4; margin: 10mm; }
+  .icost-architecture { print-color-adjust: exact; -webkit-print-color-adjust: exact; font-size: 12px; }
+  .icost-architecture .wrap { padding-left: 0; padding-right: 0; }
+  .icost-architecture .stage,.icost-architecture .diploma { break-inside: avoid; }
+  .icost-architecture .intro { padding: 20px 0; }
+  .icost-architecture .programs { padding-bottom: 16px; }
+}
+
+/* V2.0 â€” certification pyramid and professional competency overview */
+.icost-architecture .pyramid-section {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 25px 30px 28px;
+  margin-bottom: 42px;
+}
+.icost-architecture .pyramid-section h2 {
+  color: var(--navy-deep); font-size: clamp(22px, 3vw, 30px);
+  font-weight: 400; letter-spacing: -.55px; text-align: center;
+}
+.icost-architecture .pyramid-layout {
+  display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center; gap: 38px; margin-top: 14px;
+}
+.icost-architecture .pyramid-art { margin: 0; min-width: 0; }
+.icost-architecture .pyramid-art svg {
+  display: block; width: 100%; height: auto; overflow: visible;
+  font-family: inherit;
+}
+.icost-architecture .pyramid-level { font-size: 17px; letter-spacing: 1.25px; font-weight: 500; }
+.icost-architecture .pyramid-abbr { font-weight: 600; }
+.icost-architecture .pyramid-role { font-weight: 400; }
+.icost-architecture .competencies { display: grid; gap: 0; }
+.icost-architecture .competency {
+  display: grid; grid-template-columns: 6px minmax(0,1fr); gap: 14px;
+  padding: 17px 0; border-bottom: 1px solid var(--line);
+}
+.icost-architecture .competency:last-child { border-bottom: 0; }
+.icost-architecture .competency-swatch { border-radius: 3px; background: #e0f2fe; }
+.icost-architecture .competency:nth-child(2) .competency-swatch { background: #93c5fd; }
+.icost-architecture .competency:nth-child(3) .competency-swatch { background: var(--navy); }
+.icost-architecture .competency h3 { font-size: 17px; font-weight: 550; line-height: 1.35; color: var(--navy); }
+.icost-architecture .competency p { color: var(--muted); font-size: 15px; line-height: 1.55; margin-top: 5px; }
+.icost-architecture .architecture-heading { margin-bottom: 21px; text-align: center; }
+.icost-architecture .architecture-heading h2 {
+  color: var(--navy-deep); font-size: clamp(24px, 3.4vw, 34px);
+  font-weight: 350; line-height: 1.2; letter-spacing: -.7px;
+}
+.icost-architecture .architecture-heading p { max-width: 680px; margin: 8px auto 0; color: var(--muted); font-size: 14px; }
+@media (max-width: 800px) {
+  .icost-architecture .pyramid-section { padding: 20px 18px; margin-bottom: 32px; }
+  .icost-architecture .pyramid-layout { grid-template-columns: minmax(0,1fr); gap: 15px; }
+  .icost-architecture .pyramid-art { max-width: 520px; width: 100%; margin: 0 auto; }
+  .icost-architecture .competency { padding: 13px 0; }
+}
+@media (max-width: 420px) {
+  .icost-architecture .pyramid-section { padding: 18px 12px; }
+  .icost-architecture .pyramid-level { font-size: 20px; letter-spacing: .5px; }
+  .icost-architecture .pyramid-role { font-size: 23px; }
+}
+@media print {
+  .icost-architecture .pyramid-section { break-inside: avoid; margin-bottom: 24px; }
+  .icost-architecture .pyramid-layout { grid-template-columns: 1.25fr 1fr; gap: 20px; }
+  .icost-architecture .architecture-heading { margin-bottom: 14px; }
+}
+/* V4.0 â€” supporting certification framework */
+.icost-architecture .page-nav { display:flex; flex-wrap:wrap; justify-content:center; gap:8px 15px; padding:0 0 22px; font-size:13px; }
+.icost-architecture .page-nav a { color:var(--blue); text-decoration:none; border-bottom:1px solid transparent; }
+.icost-architecture .page-nav a:hover { border-bottom-color:var(--blue); }
+.icost-architecture a:focus-visible,.icost-architecture button:focus-visible,.icost-architecture summary:focus-visible { outline:3px solid #7c9fbe; outline-offset:3px; }
+.icost-architecture :is(.pyramid-section,.programs,.support-section) { scroll-margin-top:20px; }
+.icost-architecture .support-section { border-top:1px solid var(--line); padding:35px 0 38px; }
+.icost-architecture .section-heading { margin-bottom:30px; text-align:center; }
+.icost-architecture .section-heading h2 { color:var(--navy-deep); font-size:clamp(24px,3vw,32px); font-weight:350; letter-spacing:-.65px; line-height:1.2; }
+.icost-architecture .section-heading p { margin:10px auto 0; max-width:780px; color:var(--muted); font-size:1.025rem; }
+.icost-architecture .eligibility-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.icost-architecture .two-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.icost-architecture .compact { margin-top:16px; }
+.icost-architecture .support-card { min-width:0; border:1px solid var(--line); border-radius:8px; padding:19px; background:#fff; display:flex; flex-direction:column; align-items:stretch; gap:8px; }
+.icost-architecture .support-card h3 { color:var(--navy); font-size:17px; font-weight:550; line-height:1.3; }
+.icost-architecture .support-card p { color:var(--muted); font-size:13px; line-height:1.6; }
+.icost-architecture .support-card .card-sub { font-size:12px; color:var(--blue); font-weight:550; }
+.icost-architecture .entry-rule { border-top:1px solid var(--line); margin-top:auto; padding-top:11px; font-size:14px; color:var(--navy); }
+.icost-architecture .pathway-map { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2.7fr); gap:20px; align-items:stretch; margin-top:18px; border-radius:8px; background:var(--soft); border:1px solid var(--line); padding:15px; }
+.icost-architecture .path-origin { background: var(--academy-banner-gradient); color:#fff; border-radius:6px; display:flex; flex-direction:column; justify-content:center; align-items:center; padding:15px 9px; text-align:center; }
+.icost-architecture .path-origin strong { font-size:23px; font-weight:600; }
+.icost-architecture .path-origin span { color:#d7e4f0; font-size:12px; }
+.icost-architecture .path-branch { display:grid; gap:8px; }
+.icost-architecture .path-lane { display:grid; grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr); gap:5px; align-items:center; }
+.icost-architecture .path-lane > span { border:1px solid var(--line); background:#fff; padding:10px; border-radius:5px; font-weight:600; color:var(--navy); font-size:14px; }
+.icost-architecture .path-lane b { color:var(--blue); text-align:center; font-weight:500; }
+.icost-architecture .path-lane small { display:block; color:var(--muted); font-size:11px; font-weight:400; }
+.icost-architecture .path-lane .path-end { grid-column:3; border:0; background:transparent; font-size:12px; color:var(--muted); font-weight:400; }
+.icost-architecture .path-lane .path-expert { background:#e9eff6; border-color:#b6cadd; }
+.icost-architecture .policy-note { padding:13px 16px; border-left:3px solid var(--accent); background:var(--soft); margin-top:17px; color:var(--muted); font-size:12px; line-height:1.6; }
+.icost-architecture .policy-note strong { color:var(--navy); }
+.icost-architecture .action-button { font:inherit; font-size:13px; font-weight:550; border:1px solid var(--navy); border-radius:5px; background: var(--academy-banner-gradient); color:#fff; padding:10px 14px; cursor:pointer; white-space:nowrap; }
+.icost-architecture .action-button:hover { background:var(--blue); }
+.icost-architecture .faq-list { border-top:1px solid var(--line); }
+.icost-architecture details { border-bottom:1px solid var(--line); padding:14px 0; }
+.icost-architecture summary { display:flex; align-items:baseline; justify-content:space-between; gap:20px; list-style:none; font-size:15px; font-weight:500; color:var(--navy); cursor:pointer; }
+.icost-architecture summary::-webkit-details-marker { display:none; }
+.icost-architecture summary:after { content:"+"; color:var(--blue); font-size:20px; font-weight:400; }
+.icost-architecture details[open] summary:after { content:"âˆ’"; }
+.icost-architecture details p { font-size:13px; line-height:1.65; color:var(--muted); padding-top:8px; max-width:900px; }
+@media(max-width:800px) {
+  .icost-architecture .eligibility-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .icost-architecture .support-section { padding:28px 0; }
+}
+@media(max-width:560px) {
+  .icost-architecture .eligibility-grid,.icost-architecture .two-grid { grid-template-columns:minmax(0,1fr); }
+  .icost-architecture .support-card { padding:15px; }
+  .icost-architecture .pathway-map { grid-template-columns:minmax(0,1fr); gap:10px; padding:10px; }
+  .icost-architecture .path-lane { grid-template-columns:minmax(0,1fr) 15px minmax(0,1fr); }
+  .icost-architecture .path-lane > span { padding:9px 7px; }
+  .icost-architecture .page-nav { gap:7px 12px; }
+}
+@media print {
+  .icost-architecture .page-nav { display:none; }
+  .icost-architecture .support-card,.icost-architecture details { break-inside:avoid; }
+}
+
+/* V4.0 â€” shared delivery model across the current mentorship programs. */
+.icost-architecture .mentorship-overview { background:var(--soft); border:1px solid var(--line); border-radius:9px; padding:19px 21px; margin-bottom:21px; }
+.icost-architecture .mentorship-overview h3 { font-size:20px; font-weight:500; color:var(--navy); line-height:1.25; margin-bottom:6px; }
+.icost-architecture .mentorship-overview p { font-size:15px; color:var(--muted); }
+.icost-architecture .delivery-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; margin-top:15px; }
+.icost-architecture .delivery-grid > div { border-left:2px solid var(--accent); padding:3px 10px; min-width:0; }
+.icost-architecture .delivery-grid strong { display:block; font-size:15px; font-weight:600; color:var(--navy); line-height:1.4; }
+.icost-architecture .delivery-grid span { display:block; font-size:14px; color:var(--muted); margin-top:4px; line-height:1.4; }
+@media(max-width:800px) { .icost-architecture .delivery-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; } }
+@media(max-width:420px) { .icost-architecture .mentorship-overview { padding:15px 12px; } .icost-architecture .delivery-grid { grid-template-columns:minmax(0,1fr); } }
+@media print { .icost-architecture .mentorship-overview { break-inside:avoid; } }
+
+/* ==========================================================================
+   Site-Aligned Component Upgrades (preserving original text colors)
+   ========================================================================== */
+.icost-architecture .page-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 18px;
+  margin: 28px 0 12px;
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.icost-architecture .page-nav a {
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy);
+  text-decoration: none;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  transition: all 0.2s ease;
+}
+
+.icost-architecture .page-nav a:hover {
+  background: #e1effb;
+  border-color: #93c5fd;
+  transform: translateY(-1px);
+}
+
+.icost-architecture .architecture-heading,
+.icost-architecture .support-section > h2,
+.icost-architecture .pyramid-section > h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.icost-architecture .stage,
+.icost-architecture .support-card,
+.icost-architecture .pyramid-card,
+.icost-architecture .specialization,
+.icost-architecture .pillar,
+.icost-architecture .diploma {
+  border-radius: 14px;
+  box-shadow: 0 6px 22px rgba(15, 23, 42, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.icost-architecture .specialization:hover,
+.icost-architecture .pillar:hover,
+.icost-architecture .support-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
+}
+
+.icost-architecture .aice-outcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-block: 18px;
+  font-size: 0.9375rem;
+}
+
+.icost-architecture .action-button.aice-explore {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 12px;
+  min-height: 48px;
+  padding: 11px 24px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .icost-architecture .aice-outcome {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+}
+
+.icost-architecture .action-button {
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.icost-architecture .action-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(20, 47, 80, 0.22);
+}
+
+.icost-architecture .faq-item {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 20px;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.icost-architecture .faq-item:hover {
+  border-color: #93c5fd;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+
+/* ==========================================================================
+   Additional Site-Matched Section, Diagram & Widget Polish
+   ========================================================================== */
+.icost-architecture .pyramid-art {
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+.icost-architecture .architecture-heading h2,
+.icost-architecture .support-section > h2,
+.icost-architecture .pyramid-section > h2 {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.icost-architecture .architecture-heading h2::after,
+.icost-architecture .support-section > h2::after,
+.icost-architecture .pyramid-section > h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--navy), var(--blue));
+}
+
+.icost-architecture .pyramid-section,
+.icost-architecture .support-section {
+  text-align: center;
+}
+
+.icost-architecture .pyramid-section > *,
+.icost-architecture .support-section > * {
+  text-align: left;
+}
+
+.icost-architecture .pyramid-section > h2,
+.icost-architecture .support-section > h2,
+.icost-architecture .support-section > .section-lead {
+  text-align: center;
+}
+
+/* Make "Special Program" separator much more visible */
+.icost-architecture .section-separator {
+  margin: 36px 0 22px;
+  gap: 16px;
+}
+
+.icost-architecture .section-separator::before,
+.icost-architecture .section-separator::after {
+  height: 2px;
+  background: var(--academy-banner-gradient);
+}
+
+.icost-architecture .section-separator span {
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 10px;
+  background: var(--navy);
+  border: 1px solid var(--navy-deep);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(16, 39, 64, 0.18);
+}
+
+/* ==========================================================================
+   Visual Rhythm & Card Differentiation (preserving all text colors)
+   ========================================================================== */
+.icost-architecture .pyramid-section,
+.icost-architecture #eligibility,
+.icost-architecture #faq {
+  background: #f4f7fb;
+  box-shadow: 0 0 0 100vmax #f4f7fb;
+  clip-path: inset(0 -100vmax);
+  padding: clamp(32px, 4vw, 56px) 0;
+  border-radius: 0;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.icost-architecture .support-card {
+  background: #ffffff;
+  border-top: 3px solid var(--navy);
+}
+
+.icost-architecture .support-card:nth-child(even) {
+  border-top-color: var(--blue);
+}
+
+.icost-architecture .pillar {
+  background: #f0f5fa;
+  border-left: 3px solid var(--blue);
+}
+
+.icost-architecture .specialization {
+  border-top: 4px solid var(--blue);
+  background: #ffffff;
+}
+
+/* Make pathway connectors ("Choose your specialization", "Mechanical pathway only") visually prominent */
+.icost-architecture .connector {
+  height: 60px;
+  margin: 4px 0;
+}
+
+.icost-architecture .connector::before {
+  border-left: 2px solid var(--accent);
+}
+
+.icost-architecture .connector::after {
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid var(--blue);
+  border-bottom: 2px solid var(--blue);
+  left: calc(50% - 4px);
+  bottom: 3px;
+}
+
+.icost-architecture .connector span {
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 10px;
+  background: var(--academy-banner-gradient);
+  border: 1px solid var(--navy-deep);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  box-shadow: 0 4px 12px rgba(16, 39, 64, 0.18);
+}
+
+/* ==========================================================================
+   Site-Standard Typography (matching NewCertificationPage & other pages)
+   ========================================================================== */
+.icost-architecture {
+  font-family: 'Figtree', 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.icost-architecture h1,
+.icost-architecture h2,
+.icost-architecture h3,
+.icost-architecture h4 {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.icost-architecture .architecture-heading h2,
+.icost-architecture .support-section h2,
+.icost-architecture .pyramid-section h2 {
+  color: var(--navy-deep);
+  font-size: clamp(1.85rem, 3vw, 2.5rem) !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.02em !important;
+}
+
+.icost-architecture .section-lead,
+.icost-architecture .architecture-heading p {
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.icost-architecture .stage-head h2 {
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.icost-architecture .mini h3,
+.icost-architecture .specialization h3,
+.icost-architecture .pillar h3,
+.icost-architecture .support-card h3,
+.icost-architecture .faq-item h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.icost-architecture .summary,
+.icost-architecture .mini p,
+.icost-architecture .specialization li,
+.icost-architecture .pillar li,
+.icost-architecture .support-card p,
+.icost-architecture .support-card li,
+.icost-architecture .faq-item p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.icost-architecture .support-section > .section-heading {
+  text-align: center;
+}
+
+.icost-architecture .certification-enquiry-banner .v6-cta-title {
+  color: white;
+  margin-bottom: 12px;
+}
+
+.icost-architecture .certification-enquiry-banner .v6-cta-lead {
+  margin: 0 auto 30px;
+  color: #cbd5e1;
+}
+
+.certification-enquiry-banner .v6-cta-email-link {
+  color: #e0f2fe;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .certification-enquiry-banner .v6-cta-card { padding: 32px 18px; }
+  .icost-architecture .page-nav { padding: 12px 8px; gap: 6px; }
+  .icost-architecture .page-nav a { padding: 6px 10px; }
+}

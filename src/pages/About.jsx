@@ -1,3 +1,4 @@
+import AboutPractice from '../components/AboutPractice'
 import {
   ArrowIcon,
   GlobeIcon,
@@ -7,7 +8,6 @@ import {
 import { Link } from 'react-router-dom'
 import AboutBanner from '../components/AboutBanner'
 import SectionHeading from '../components/SectionHeading'
-import ActionLink from '../components/ActionLink'
 export default function About() {
   return (
     <main id="about">
@@ -127,6 +127,7 @@ export default function About() {
             </article>
           </div>
         </section>
+        <AboutPractice />
         <section className="section ">
           <SectionHeading>
             <h2>Our community</h2>
@@ -150,22 +151,26 @@ export default function About() {
             </div>
           </div>
         </section>
-        <section className="action-band">
-          <div>
-            <h2>Find a pathway that fits your goals.</h2>
-            <p>
-              Explore individual mentorship programs, certifications and corporate
-              solutions.
-            </p>
-          </div>
+        <section className="about-engage" aria-labelledby="about-engage-title">
+          <span className="about-profile-label eyebrow">Engage with us</span>
+          <h2 id="about-engage-title">
+            Build your expertise.<br />
+            Strengthen your organization.
+          </h2>
+          <p>
+            Explore a professional development pathway or discuss a tailored
+            corporate engagement.
+          </p>
           <div className="actions">
-            <ActionLink
+            <Link className="light" to="/programs">Explore Programs</Link>
+            <Link
+              className="light-outline"
               to="/contact"
-              variant="light"
-              category={'General Enquiry'}
+              state={{ category: 'Corporate Solutions Enquiry' }}
             >
-              Contact us
-            </ActionLink>
+              Corporate Enquiries
+            </Link>
+            <Link className="light-outline" to="/contact">Contact Us</Link>
           </div>
         </section>
       </div>

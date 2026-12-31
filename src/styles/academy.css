@@ -585,7 +585,7 @@ strong {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 13px;
 }
-.specialization {
+.specialization:where(:not(.icost-architecture *)) {
   display: flex;
   align-items: center;
   gap: 14px;
@@ -594,20 +594,20 @@ strong {
   border-radius: 5px;
   padding: 18px;
 }
-.specialization:hover {
+.specialization:where(:not(.icost-architecture *)):hover {
   border-color: #93adc5;
   background: #f8fbfd;
 }
-.specialization h3 {
+.specialization:where(:not(.icost-architecture *)) h3 {
   font-size: 18px;
   margin-bottom: 5px;
 }
-.specialization p {
+.specialization:where(:not(.icost-architecture *)) p {
   font-size: 14px;
   line-height: 1.45;
   margin: 0;
 }
-.specialization > div:nth-child(2) {
+.specialization:where(:not(.icost-architecture *)) > div:nth-child(2) {
   flex: 1;
 }
 .special-arrow {
@@ -615,7 +615,7 @@ strong {
   height: 18px;
   color: var(--blue);
 }
-.specialization:last-child {
+.specialization:where(:not(.icost-architecture *)):last-child {
   grid-column: 1/-1;
 }
 .level-grid {
@@ -731,20 +731,20 @@ strong {
   font-size: 13px;
   color: var(--muted);
 }
-.phase {
+.phase:where(:not(.icost-architecture *)) {
   border-top: 1px solid #d8e3eb;
   padding: 13px 0 9px;
 }
-.phase > span {
+.phase:where(:not(.icost-architecture *)) > span {
   font-size: 12px;
   color: var(--blue);
   font-weight: 600;
 }
-.phase h3 {
+.phase:where(:not(.icost-architecture *)) h3 {
   font-size: 20px;
   margin: 2px 0 6px;
 }
-.phase p {
+.phase:where(:not(.icost-architecture *)) p {
   font-size: 14px;
   line-height: 1.55;
   margin: 0;
@@ -1151,7 +1151,7 @@ strong {
   color: var(--navy);
   line-height: 1.3;
 }
-.pyramid-layout {
+.pyramid-layout:where(:not(.icost-architecture *)) {
   display: grid;
   grid-template-columns: 1fr 1.3fr;
   gap: 25px;
@@ -1436,7 +1436,7 @@ input[type='checkbox'] {
     margin-inline: clamp(-40px, calc((var(--max) - 100vw) / 2 - 12px), -12px);
   }
 }
-.faq-categories, .faq-list {
+.faq-categories, .faq-list:where(:not(.icost-architecture *)) {
   border: 1px solid var(--faq-line);
   border-radius: 12px;
 }
@@ -1499,7 +1499,7 @@ input[type='checkbox'] {
   color: var(--faq-blue);
   font-weight: 600;
 }
-.faq-list + .faq-list {
+.faq-list:where(:not(.icost-architecture *)) + .faq-list:where(:not(.icost-architecture *)) {
   margin-top: 26px;
 }
 .faq-heading {
@@ -1509,10 +1509,10 @@ input[type='checkbox'] {
 .faq-heading h2 {
   font-size: 25px;
 }
-.faq-list details {
+.faq-list:where(:not(.icost-architecture *)) details {
   border-top: 1px solid var(--faq-line);
 }
-.faq-list summary {
+.faq-list:where(:not(.icost-architecture *)) summary {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -1521,22 +1521,22 @@ input[type='checkbox'] {
   font-weight: 600;
   list-style: none;
 }
-.faq-list summary::-webkit-details-marker {
+.faq-list:where(:not(.icost-architecture *)) summary::-webkit-details-marker {
   display: none;
 }
 .faq-code {
   flex: 0 0 3ch;
 }
-.faq-list summary::after {
+.faq-list:where(:not(.icost-architecture *)) summary::after {
   content: '+';
   color: var(--faq-blue);
   margin-left: auto;
   line-height: 1;
 }
-.faq-list details[open] summary::after {
+.faq-list:where(:not(.icost-architecture *)) details[open] summary::after {
   content: '\2212';
 }
-.faq-list p {
+.faq-list:where(:not(.icost-architecture *)) p {
   line-height: 1.65;
   margin: 0 18px 16px calc(30px + 3ch);
 }
@@ -1553,7 +1553,7 @@ input[type='checkbox'] {
   .faq-results {
     max-height: none;
   }
-  .faq-list p {
+  .faq-list:where(:not(.icost-architecture *)) p {
     margin-left: 18px;
   }
 }
@@ -1856,7 +1856,7 @@ input[type='checkbox'] {
   .text-split,
   .page-hero.with-image,
   .aice-feature,
-  .pyramid-layout,
+  .pyramid-layout:where(:not(.icost-architecture *)),
   .member-section {
     grid-template-columns: 1fr;
     gap: 18px;
@@ -1877,21 +1877,21 @@ input[type='checkbox'] {
   .grid-4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .specialization:last-child {
+  .specialization:where(:not(.icost-architecture *)):last-child {
     grid-column: auto;
   }
-  .specialization {
+  .specialization:where(:not(.icost-architecture *)) {
     padding: 15px;
     gap: 10px;
   }
-  .specialization .icon {
+  .specialization:where(:not(.icost-architecture *)) .icon {
     width: 39px;
     height: 39px;
   }
-  .specialization h3 {
+  .specialization:where(:not(.icost-architecture *)) h3 {
     font-size: 17px;
   }
-  .specialization p {
+  .specialization:where(:not(.icost-architecture *)) p {
     font-size: 13px;
   }
   .aice-feature {
@@ -2016,7 +2016,7 @@ input[type='checkbox'] {
     border: 0;
     padding-bottom: 0;
   }
-  .pyramid-layout {
+  .pyramid-layout:where(:not(.icost-architecture *)) {
     padding: 15px;
   }
   .pyramid svg {
