@@ -11,6 +11,7 @@ import {
   UserIcon,
   ProfileIcon,
 } from '../components/Icons'
+import { X } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useState, useRef, useEffect, createContext, useContext } from 'react'
 import { NavLink } from 'react-router-dom'
@@ -128,8 +129,8 @@ function Navigation() {
           aria-expanded={mobile}
           aria-controls="main-nav"
         >
-          <MenuIcon />
-          <span>Menu</span>
+          {mobile ? <X aria-hidden="true" /> : <MenuIcon />}
+          <span>{mobile ? 'Close' : 'Menu'}</span>
         </button>
         <nav
           className={mobile ? 'mobile-open' : ''}

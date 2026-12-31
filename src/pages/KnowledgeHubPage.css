@@ -987,8 +987,10 @@
 @media (max-width: 600px) {
   .kh-guide-grid, .kh-selects { grid-template-columns: minmax(0, 1fr); }
   .kh-search { width: 100%; }
-  .kh-filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; }
-  .kh-filters button { flex-shrink: 0; }
+  .kh-filters button {
+    flex: 1 0 auto;
+    min-height: 44px;
+  }
   .kh-resource-card { min-height: 0; }
 }
 
