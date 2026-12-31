@@ -346,7 +346,7 @@ export default function AiceExplore() {
         <div className="iai-container">
           <div className="iai-hero-content">
             <span className="iai-hero-eyebrow">
-              iCost AI · Flagship Professional Membership
+              iCOST AI · FLAGSHIP PROFESSIONAL MEMBERSHIP
             </span>
             <h1 className="iai-hero-heading">
               Engineer cost intelligence.<br />

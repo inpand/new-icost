@@ -237,7 +237,7 @@ export default function Home() {
       </section>
       <section className="section intro-section">
         <div>
-          <span className="eyebrow">About iCost Academy</span>
+          <span className="eyebrow">About <span className="brand-initial">i</span>Cost Academy</span>
           <h2>Bridging engineering education and industrial expectations.</h2>
           <p>
             Cost engineering requires more than knowing a price. It requires an
