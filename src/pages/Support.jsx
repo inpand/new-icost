@@ -16,7 +16,7 @@ export default function Support({ verify = false }) {
         )}
         <Link
           className="secondary"
-          to="/contact"
+          // to="/contact"
           state={{
             category: verify ? 'Certification Enquiry' : 'Membership Support',
           }}
