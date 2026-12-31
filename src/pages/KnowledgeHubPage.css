@@ -1026,10 +1026,7 @@
 }
 
 .kh-catalogue {
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(24px, 4vw, 56px);
+  text-align: center;
   margin-top: 32px;
   padding: clamp(24px, 3.5vw, 44px);
   border: 1px solid transparent;

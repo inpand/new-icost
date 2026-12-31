@@ -54,7 +54,7 @@ const HERO_STATS = [
   { value: '20+', label: 'Years of Founder Industry Experience', icon: 'cap' },
   { value: '3,000+', label: 'Professional Community Reach', icon: 'community' },
   { value: '12,000+', label: 'LinkedIn Followers', icon: 'linkedin' },
-  { value: '500+', label: 'Global Conference Registrations', icon: 'calendar' },
+  { value: '500+', label: 'Global Cost Engineering Conference Registrations', icon: 'calendar' },
 ]
 
 function HeroStatIcon({ type }) {
