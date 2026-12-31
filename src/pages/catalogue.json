@@ -1,0 +1,1052 @@
+[
+  {
+    "title": "What Is Cost Engineering?",
+    "discipline": 0,
+    "type": "Articles",
+    "access": "Free",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "The Seven Core Cost Drivers",
+    "discipline": 0,
+    "type": "Articles",
+    "access": "Free",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Machine Hour Rate Explained",
+    "discipline": 0,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Cost Engineering in Product Development",
+    "discipline": 0,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Make-or-Buy Economics",
+    "discipline": 0,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "AI in Cost Engineering",
+    "discipline": 0,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Cost Engineering Fundamentals",
+    "discipline": 0,
+    "type": "E-books",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Manufacturing Cost Drivers Handbook",
+    "discipline": 0,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Machine Hour Rate Practical Guide",
+    "discipline": 0,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "The Future of Cost Engineering with AI",
+    "discipline": 0,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Cost Engineering Maturity Model",
+    "discipline": 0,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Cost Visibility and Business Decisions",
+    "discipline": 0,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Cost Engineering 101",
+    "discipline": 0,
+    "type": "Presentations",
+    "access": "Free",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Manufacturing Cost Drivers",
+    "discipline": 0,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Cost Engineering Transformation",
+    "discipline": 0,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Machine Hour Rate",
+    "discipline": 0,
+    "type": "Calculators",
+    "access": "Free",
+    "description": "Estimate hourly machine cost from annual fixed costs, productive hours and hourly operating cost."
+  },
+  {
+    "title": "Cycle Time",
+    "discipline": 0,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Calculate production time per unit from available production time and output."
+  },
+  {
+    "title": "Energy Cost",
+    "discipline": 0,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Gross Weight",
+    "discipline": 0,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Material Cost",
+    "discipline": 0,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Estimate net material cost using gross material quantity, rate and scrap recovery."
+  },
+  {
+    "title": "Overhead Allocation",
+    "discipline": 0,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Cost Breakdown Structure Template",
+    "discipline": 0,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Machine Hour Rate Worksheet",
+    "discipline": 0,
+    "type": "Templates",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Manufacturing Cost Estimate Template",
+    "discipline": 0,
+    "type": "Templates",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Cost Engineering Fundamentals Quiz",
+    "discipline": 0,
+    "type": "Assessments",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Cost Driver Knowledge Check",
+    "discipline": 0,
+    "type": "Assessments",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in cost engineering."
+  },
+  {
+    "title": "Should-Costing Fundamentals",
+    "discipline": 1,
+    "type": "Articles",
+    "access": "Free",
+    "description": "Understand the building blocks of a structured bottom-up should-cost model."
+  },
+  {
+    "title": "Anatomy of a Should-Cost Model",
+    "discipline": 1,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Process-Based Costing Basics",
+    "discipline": 1,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Cost vs Price vs Value",
+    "discipline": 1,
+    "type": "Articles",
+    "access": "Free",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Understanding Conversion Cost",
+    "discipline": 1,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Should-Costing Handbook",
+    "discipline": 1,
+    "type": "E-books",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Sheet Metal Costing Guide",
+    "discipline": 1,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Machining Costing Guide",
+    "discipline": 1,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Casting Costing Guide",
+    "discipline": 1,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Forging Costing Guide",
+    "discipline": 1,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Plastic Molding Costing Guide",
+    "discipline": 1,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Welding Costing Guide",
+    "discipline": 1,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "PCB Costing Guide",
+    "discipline": 1,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "PCBA Costing Guide",
+    "discipline": 1,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Wiring Harness Costing Guide",
+    "discipline": 1,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Should-Costing Best Practices",
+    "discipline": 1,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Model Assumptions and Confidence Ranges",
+    "discipline": 1,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Should-Costing Adoption Challenges",
+    "discipline": 1,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Should-Cost Model Anatomy",
+    "discipline": 1,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Bottom-Up Costing Workflow",
+    "discipline": 1,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Mechanical Process Costing Overview",
+    "discipline": 1,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Sheet Metal Blank",
+    "discipline": 1,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Welding Cost",
+    "discipline": 1,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Casting Yield",
+    "discipline": 1,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Estimate gross melt requirement from net casting weight and yield percentage."
+  },
+  {
+    "title": "Molding Cost",
+    "discipline": 1,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Machining Removal Rate",
+    "discipline": 1,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "CNC Turning Cost Model",
+    "discipline": 1,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Sheet Metal Stamping Cost Model",
+    "discipline": 1,
+    "type": "Templates",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Casting Should-Cost Worksheet",
+    "discipline": 1,
+    "type": "Templates",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Injection Molding Cost Model",
+    "discipline": 1,
+    "type": "Templates",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "PCB Cost Breakdown Template",
+    "discipline": 1,
+    "type": "Templates",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "PCBA Cost Breakdown Template",
+    "discipline": 1,
+    "type": "Templates",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Should-Costing Readiness Quiz",
+    "discipline": 1,
+    "type": "Assessments",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Manufacturing Costing Skills Check",
+    "discipline": 1,
+    "type": "Assessments",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in should-costing."
+  },
+  {
+    "title": "Fact-Based Negotiation",
+    "discipline": 2,
+    "type": "Articles",
+    "access": "Free",
+    "description": "Learn how cost evidence can support supplier conversations and sourcing decisions."
+  },
+  {
+    "title": "Cost Savings vs Cost Avoidance",
+    "discipline": 2,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "BATNA and WATNA Explained",
+    "discipline": 2,
+    "type": "Articles",
+    "access": "Free",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Supplier Quote Analysis",
+    "discipline": 2,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Total Cost of Ownership",
+    "discipline": 2,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Fact-Based Negotiation Handbook",
+    "discipline": 2,
+    "type": "E-books",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Strategic Sourcing Essentials",
+    "discipline": 2,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Supplier Cost Analysis Guide",
+    "discipline": 2,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "The Fact-Based Negotiation Framework",
+    "discipline": 2,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Should-Costing in Supplier Negotiations",
+    "discipline": 2,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Fact-Based Negotiation Playbook",
+    "discipline": 2,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Supplier Cost Transparency",
+    "discipline": 2,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Sourcing Value Creation",
+    "discipline": 2,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Savings Percentage",
+    "discipline": 2,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Cost Avoidance",
+    "discipline": 2,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Landed Cost",
+    "discipline": 2,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "RFQ Comparison Matrix",
+    "discipline": 2,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Supplier Cost Breakdown Request",
+    "discipline": 2,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Negotiation Preparation Checklist",
+    "discipline": 2,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "TCO Comparison Template",
+    "discipline": 2,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Negotiation Knowledge Check",
+    "discipline": 2,
+    "type": "Assessments",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Sourcing Competency Quiz",
+    "discipline": 2,
+    "type": "Assessments",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in strategic sourcing."
+  },
+  {
+    "title": "Design to Cost vs Design to Value",
+    "discipline": 2,
+    "type": "Articles",
+    "access": "Free",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Value Analysis vs Value Engineering",
+    "discipline": 3,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Functional Analysis Basics",
+    "discipline": 3,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "DFMA Fundamentals",
+    "discipline": 3,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Value Opportunity Identification",
+    "discipline": 3,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "VAVE Practical Handbook",
+    "discipline": 3,
+    "type": "E-books",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "DFMA Essentials Guide",
+    "discipline": 3,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Design-to-Value Toolkit",
+    "discipline": 3,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Value Engineering Opportunity Funnel",
+    "discipline": 3,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Design-to-Value Transformation",
+    "discipline": 3,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "VAVE Opportunity Funnel",
+    "discipline": 3,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "DFMA in Product Development",
+    "discipline": 3,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Functional Analysis Workshop",
+    "discipline": 3,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Value Index",
+    "discipline": 3,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Cost Reduction Percentage",
+    "discipline": 3,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Payback Period",
+    "discipline": 3,
+    "type": "Calculators",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "VAVE Idea Register",
+    "discipline": 3,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Function-Cost Analysis Sheet",
+    "discipline": 3,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "DFMA Checklist",
+    "discipline": 3,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Idea Prioritization Matrix",
+    "discipline": 3,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "VAVE Fundamentals Quiz",
+    "discipline": 3,
+    "type": "Assessments",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "DFMA Knowledge Check",
+    "discipline": 3,
+    "type": "Assessments",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in vave & dfma."
+  },
+  {
+    "title": "Cost Engineering Career Roadmap",
+    "discipline": 4,
+    "type": "Articles",
+    "access": "Free",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "How to Explain a Should-Cost Model in an Interview",
+    "discipline": 4,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Technical Interview Preparation",
+    "discipline": 4,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Building a Cost Engineering Portfolio",
+    "discipline": 4,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Career Progression from Estimator to Cost Engineer",
+    "discipline": 4,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Cost Engineer Interview Handbook",
+    "discipline": 4,
+    "type": "E-books",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Should-Costing Interview Question Bank",
+    "discipline": 4,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Professional Career Growth Guide",
+    "discipline": 4,
+    "type": "E-books",
+    "access": "Premium",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Interview Preparation Framework",
+    "discipline": 4,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Career Skills Roadmap",
+    "discipline": 4,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "How to Present Cost Savings Projects",
+    "discipline": 4,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Cost Engineer Resume Checklist",
+    "discipline": 4,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "STAR Interview Answer Worksheet",
+    "discipline": 4,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Technical Portfolio Template",
+    "discipline": 4,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Interview Preparation Tracker",
+    "discipline": 4,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Cost Engineering Interview Questions",
+    "discipline": 4,
+    "type": "Interview Prep",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Should-Costing Interview Questions",
+    "discipline": 4,
+    "type": "Interview Prep",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Machining Interview Questions",
+    "discipline": 4,
+    "type": "Interview Prep",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Casting Interview Questions",
+    "discipline": 4,
+    "type": "Interview Prep",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Sheet Metal Interview Questions",
+    "discipline": 4,
+    "type": "Interview Prep",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Strategic Sourcing Interview Questions",
+    "discipline": 4,
+    "type": "Interview Prep",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "VAVE Interview Questions",
+    "discipline": 4,
+    "type": "Interview Prep",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Behavioral Interview Questions",
+    "discipline": 4,
+    "type": "Interview Prep",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Cost Engineering Skills Self-Assessment",
+    "discipline": 4,
+    "type": "Assessments",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Interview Readiness Check",
+    "discipline": 4,
+    "type": "Assessments",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "Professional Competency Assessment",
+    "discipline": 4,
+    "type": "Assessments",
+    "access": "Membership",
+    "description": "Explore practical concepts, examples and applications in career & interview."
+  },
+  {
+    "title": "AI Applications in Cost Engineering: Practical Use Cases",
+    "discipline": 5,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI Applications in Cost Engineering: Practical Use Cases. Explore responsible, practical AI-assisted methods in cost engineering."
+  },
+  {
+    "title": "AI-Assisted Cost Engineering Fundamentals",
+    "discipline": 5,
+    "type": "E-books",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI-Assisted Cost Engineering Fundamentals. Explore responsible, practical AI-assisted methods in cost engineering."
+  },
+  {
+    "title": "AI Governance and Data Quality for Cost Engineering",
+    "discipline": 5,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI Governance and Data Quality for Cost Engineering. Explore responsible, practical AI-assisted methods in cost engineering."
+  },
+  {
+    "title": "AI Cost Data Readiness Checklist",
+    "discipline": 5,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI Cost Data Readiness Checklist. Explore responsible, practical AI-assisted methods in cost engineering."
+  },
+  {
+    "title": "AI Cost Engineering Literacy Assessment",
+    "discipline": 5,
+    "type": "Assessments",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI Cost Engineering Literacy Assessment. Explore responsible, practical AI-assisted methods in cost engineering."
+  },
+  {
+    "title": "AI-Assisted Should-Cost Model Development",
+    "discipline": 5,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI-Assisted Should-Cost Model Development. Explore responsible, practical AI-assisted methods in should-costing."
+  },
+  {
+    "title": "Generative AI for Should-Costing: Practitioner Guide",
+    "discipline": 5,
+    "type": "E-books",
+    "access": "Membership",
+    "description": "AI Cost Engineering: Generative AI for Should-Costing: Practitioner Guide. Explore responsible, practical AI-assisted methods in should-costing."
+  },
+  {
+    "title": "AI Prompt Library for Manufacturing Cost Drivers",
+    "discipline": 5,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI Prompt Library for Manufacturing Cost Drivers. Explore responsible, practical AI-assisted methods in should-costing."
+  },
+  {
+    "title": "Validating AI-Generated Should-Cost Estimates",
+    "discipline": 5,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "AI Cost Engineering: Validating AI-Generated Should-Cost Estimates. Explore responsible, practical AI-assisted methods in should-costing."
+  },
+  {
+    "title": "AI in Machining, Casting and Sheet Metal Costing",
+    "discipline": 5,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI in Machining, Casting and Sheet Metal Costing. Explore responsible, practical AI-assisted methods in should-costing."
+  },
+  {
+    "title": "AI for Supplier Quotation Analysis",
+    "discipline": 5,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI for Supplier Quotation Analysis. Explore responsible, practical AI-assisted methods in strategic sourcing."
+  },
+  {
+    "title": "AI-Assisted RFQ Comparison Worksheet",
+    "discipline": 5,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI-Assisted RFQ Comparison Worksheet. Explore responsible, practical AI-assisted methods in strategic sourcing."
+  },
+  {
+    "title": "AI for Fact-Based Supplier Negotiation",
+    "discipline": 5,
+    "type": "E-books",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI for Fact-Based Supplier Negotiation. Explore responsible, practical AI-assisted methods in strategic sourcing."
+  },
+  {
+    "title": "Responsible AI in Procurement and Sourcing",
+    "discipline": 5,
+    "type": "White Papers",
+    "access": "Membership",
+    "description": "AI Cost Engineering: Responsible AI in Procurement and Sourcing. Explore responsible, practical AI-assisted methods in strategic sourcing."
+  },
+  {
+    "title": "AI-Enabled VAVE Opportunity Identification",
+    "discipline": 5,
+    "type": "Articles",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI-Enabled VAVE Opportunity Identification. Explore responsible, practical AI-assisted methods in vave & dfma."
+  },
+  {
+    "title": "AI Functional Analysis and Idea Screening Template",
+    "discipline": 5,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI Functional Analysis and Idea Screening Template. Explore responsible, practical AI-assisted methods in vave & dfma."
+  },
+  {
+    "title": "AI for DFMA and Design-to-Value Workshops",
+    "discipline": 5,
+    "type": "Presentations",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI for DFMA and Design-to-Value Workshops. Explore responsible, practical AI-assisted methods in vave & dfma."
+  },
+  {
+    "title": "AI-Assisted Value Engineering Playbook",
+    "discipline": 5,
+    "type": "E-books",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI-Assisted Value Engineering Playbook. Explore responsible, practical AI-assisted methods in vave & dfma."
+  },
+  {
+    "title": "AI Cost Engineering Interview Questions",
+    "discipline": 5,
+    "type": "Interview Prep",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI Cost Engineering Interview Questions. Explore responsible, practical AI-assisted methods in career & interview."
+  },
+  {
+    "title": "AI-Assisted Cost Engineer Interview Preparation Planner",
+    "discipline": 5,
+    "type": "Templates",
+    "access": "Membership",
+    "description": "AI Cost Engineering: AI-Assisted Cost Engineer Interview Preparation Planner. Explore responsible, practical AI-assisted methods in career & interview."
+  }
+]
