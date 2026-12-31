@@ -1,0 +1,142 @@
+{
+  "service": {
+    "code": "C01",
+    "label": "C01 · CORPORATE SERVICE",
+    "title": "Corporate Technical Training",
+    "status": "By enquiry",
+    "duration": "1–5 days / customized",
+    "description": "Mechanical, PCB/PCBA, electrical and harness costing; DtC, DtV, DFMA, VA/VE and fact-based negotiation.",
+    "detailLabel": "Deliverables",
+    "detail": "Customized curriculum, practical costing workbooks and learning review.",
+    "outcome": "Repeatable costing skills for engineering and sourcing teams.",
+    "note": "Reference indicative rate · Request quote"
+  },
+  "domains": [
+    {
+      "id": "mechanical",
+      "name": "Mechanical",
+      "domainCode": "DOMAIN 01",
+      "category": "Industrial Fabrication",
+      "title": "Mechanical Cost Engineering",
+      "desc": "From raw stock metallurgy to machine kinematics, multi-axis tooling, cycle-time derivations and automated finishing.",
+      "modules": [
+        "Sheet Metal & Stamping",
+        "CNC Machining & Turning",
+        "High-Pressure Casting",
+        "Forging & Extrusion",
+        "Injection Molding",
+        "Welding & Fabrication"
+      ]
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "domainCode": "DOMAIN 02",
+      "category": "Silicon & PCBA",
+      "title": "Electronics Cost Engineering",
+      "desc": "Rigorous silicon substrate costing, layer stacking, high-speed SMT assembly, discrete component pricing and yield loss.",
+      "modules": [
+        "PCB Substrate Fabrication",
+        "PCBA SMT Assembly Lines",
+        "Discrete Component Pricing",
+        "Semiconductor Cost Indices",
+        "BOM Teardown Analytics",
+        "Test & Yield Loss Modeling"
+      ]
+    },
+    {
+      "id": "electromechanical",
+      "name": "Electromechanical",
+      "domainCode": "DOMAIN 03",
+      "category": "Power & Harnessing",
+      "title": "Electromechanical Engineering",
+      "desc": "Complex electrical power distribution, wire harnessing, automotive connectors, busbars and automated sub-assemblies.",
+      "modules": [
+        "LV & HV Wiring Harnesses",
+        "Automotive Connectors",
+        "Busbar Copper Costing",
+        "Overmolding Processes",
+        "Electromechanical Actuators",
+        "Sub-assembly Testing"
+      ]
+    },
+    {
+      "id": "cve",
+      "name": "Cost & Value Engineering",
+      "domainCode": "DOMAIN 04",
+      "category": "VAVE & Optimization",
+      "title": "Cost & Value Engineering",
+      "desc": "Holistic product cost optimization, teardowns, competitive benchmarking, design-to-cost alternatives and executive roadmaps.",
+      "modules": [
+        "DFMA Principles",
+        "Design-to-Cost (DtC)",
+        "Design-to-Value (DtV)",
+        "Structured VAVE Teardown",
+        "Total Cost of Ownership",
+        "Competitive Benchmarking"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "code": "P01",
+      "label": "P01 · PACKAGE",
+      "title": "Corporate Technical Excellence",
+      "status": "Custom scope",
+      "duration": "3–5 days",
+      "description": "Engineering and manufacturing teams",
+      "detailLabel": "Scope",
+      "detail": "Commodity training, practical cost models and competency review.",
+      "outcome": "Apply consistent process-based costing.",
+      "note": "Proposed indicative rate · Request quote"
+    },
+    {
+      "code": "P02",
+      "label": "P02 · PACKAGE",
+      "title": "Procurement Cost Intelligence",
+      "status": "Custom scope",
+      "duration": "2–3 days",
+      "description": "Procurement and sourcing teams",
+      "detailLabel": "Scope",
+      "detail": "Supplier cost breakdown, total cost analysis and negotiation cases.",
+      "outcome": "Prepare evidence-based supplier discussions.",
+      "note": "Proposed indicative rate · Request quote"
+    },
+    {
+      "code": "P03",
+      "label": "P03 · PACKAGE",
+      "title": "Design & Value Transformation",
+      "status": "Custom scope",
+      "duration": "3–5 days",
+      "description": "Design, NPD and product development teams",
+      "detailLabel": "Scope",
+      "detail": "DtC, DtV, DFMA and VA/VE exercises using agreed cases.",
+      "outcome": "Identify and evaluate value improvement opportunities.",
+      "note": "Proposed indicative rate · Request quote"
+    },
+    {
+      "code": "P04",
+      "label": "P04 · PACKAGE",
+      "title": "Build Your Cost Engineering Team",
+      "status": "Custom scope",
+      "duration": "2–3 months",
+      "description": "Organizations establishing a new function",
+      "detailLabel": "Scope",
+      "detail": "Role mapping, team structure, technical hiring support and onboarding.",
+      "outcome": "Establish a structured, technically capable team.",
+      "note": "Proposed indicative rate · Request quote"
+    },
+    {
+      "code": "P05",
+      "label": "P05 · PACKAGE",
+      "title": "Cost Engineering Capability Accelerator",
+      "status": "Custom scope",
+      "duration": "3–6 months",
+      "description": "Existing cost engineering teams",
+      "detailLabel": "Scope",
+      "detail": "Skills assessment, advanced training, methodology alignment and competency validation.",
+      "outcome": "Improve internal consistency and independent application.",
+      "note": "Proposed indicative rate · Request quote"
+    }
+  ]
+}

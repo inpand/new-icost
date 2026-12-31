@@ -5,7 +5,7 @@ import Banner from '../components/Banner'
 import { useLocation } from 'react-router-dom'
 import { useState, useRef, useEffect } from 'react'
 export default function Contact() {
-  const category = useLocation().state?.category
+  const { category, requirements } = useLocation().state ?? {}
   const [draft, setDraft] = useState('')
   const [status, setStatus] = useState('')
   const panel = useRef(null),
@@ -134,6 +134,7 @@ export default function Contact() {
               <textarea
                 id="enquiry-requirements"
                 name="requirements"
+                defaultValue={requirements}
                 rows="5"
                 required
                 placeholder="Tell us about your learning or business requirements."

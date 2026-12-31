@@ -1,9 +1,51 @@
-import { TargetIcon, CheckIcon } from '../components/Icons'
+import { TargetIcon } from '../components/Icons'
 import { Link } from 'react-router-dom'
 import Banner from '../components/Banner'
 import Breadcrumb from '../components/Breadcrumb'
-import SectionHeading from '../components/SectionHeading'
+import { OfferCard } from '../components/CorporateOffer'
+import '../styles/capability.css'
 import ActionLink from '../components/ActionLink'
+
+const capability = {
+  code: 'C02',
+  label: 'C02 \u00b7 Corporate Service',
+  status: 'By enquiry',
+  title: 'Cost Engineering Capability Development',
+  description: 'Baseline assessment, function development, structured technical learning and progress checkpoints.',
+  duration: '3\u20136 months',
+  detailLabel: 'Deliverables',
+  detail: 'Competency matrix, development roadmap and agreed methodology standards.',
+  outcome: 'Stronger internal costing capability.',
+  note: 'Proposed indicative rate \u00b7 Request quote',
+}
+
+const levels = [
+  {
+    code: 'CEA',
+    title: 'Cost Engineering Associate',
+    skills: ['Learn', 'Understand', 'Calculate'],
+    description: 'Build core cost engineering knowledge and practical cost modeling skills common to all pathways.',
+    duration: '30-Day',
+    path: '/cea',
+  },
+  {
+    code: 'CEP',
+    title: 'Cost Engineering Practitioner',
+    skills: ['Apply', 'Develop', 'Validate'],
+    description: 'Apply technology-specific expertise in Mechanical, Electronics or Electromechanical cost engineering.',
+    duration: '90-Day',
+    path: '/cep',
+  },
+  {
+    code: 'CEE',
+    title: 'Cost Engineering Expert',
+    skills: ['Optimize', 'Innovate', 'Lead'],
+    description: 'Develop advanced technical, business and strategic cost engineering skills for the Mechanical pathway.',
+    duration: '6-Month',
+    path: '/cee',
+  },
+]
+
 export default function Capability() {
   return (
     <main id="capability" className="page">
@@ -12,73 +54,56 @@ export default function Capability() {
         <span> / </span>
         <span>Capability Development</span>
       </Breadcrumb>
-      <Banner>
-        <div className="page-intro">
-          <h1>Develop sustainable organizational capability</h1>
-          <p>
-            A structured approach to strengthening your internal cost
-            engineering function.
-          </p>
-          <div className="actions">
-            <ActionLink
-              to="/contact"
-              variant="primary"
-              category={'Capability Development Enquiry'}
-            >
-              Request scope and pricing
-            </ActionLink>
+      <div className="training-intro">
+        <Banner>
+          <div className="page-intro">
+            <h1>Develop sustainable organizational capability</h1>
+            <p>
+              A structured approach to strengthening your internal cost
+              engineering function.
+            </p>
+            <div className="actions">
+              <ActionLink
+                to="/contact"
+                variant="primary"
+                category={'Capability Development Enquiry'}
+              >
+                Request scope and pricing
+              </ActionLink>
+            </div>
           </div>
+        </Banner>
+        <div className="training-service">
+          <OfferCard offer={capability} category="Capability Development Enquiry" />
         </div>
-      </Banner>
-      <section className="section ">
-        <SectionHeading>
-          <h2>Solution coverage</h2>
-        </SectionHeading>
-        <div className="line-list">
-          <article>
-            <h3>Competency assessment</h3>
-            <p>
-              Identify skill gaps and organizational development priorities.
-            </p>
-          </article>
-          <article>
-            <h3>Methodology standardization</h3>
-            <p>
-              Develop consistent modeling practices, templates and review
-              methods.
-            </p>
-          </article>
-          <article>
-            <h3>Capability roadmap</h3>
-            <p>Define roles, competencies and staged development priorities.</p>
-          </article>
-          <article>
-            <h3>Implementation support</h3>
-            <p>
-              Apply agreed methods to relevant products and engineering
-              applications.
-            </p>
-          </article>
-        </div>
-      </section>
-      <section className="section ">
-        <SectionHeading>
-          <h2>Engagement deliverables</h2>
-        </SectionHeading>
-        <ul className="plain-list">
-          <li>
-            <CheckIcon />
-            <span>Competency baseline and development roadmap</span>
-          </li>
-          <li>
-            <CheckIcon />
-            <span>Agreed methodology and process standards</span>
-          </li>
-          <li>
-            <CheckIcon />
-            <span>Progress reviews and sustainability recommendations</span>
-          </li>
-        </ul>
+      </div>
+      <section className="training-block competency" aria-labelledby="competency-heading">
+        <header>
+          <span>02 &middot; Competency Framework</span>
+          <h2 id="competency-heading">Build Competency.<br />Progress with Confidence.</h2>
+          <p>
+            Levels reflect competency, not years of experience. Professionals at any
+            career stage can begin with CEA&trade; and progress step by step.
+          </p>
+        </header>
+        <ol className="competency-levels">
+          {levels.map((level, index) => (
+            <li key={level.code}>
+              <Link to={level.path}>
+                <div className="competency-card">
+                  <span className="competency-number">L{index + 1}</span>
+                  <h3>{level.code}&trade; &mdash; {level.title}</h3>
+                  <div className="competency-skills">
+                    {level.skills.map(skill => <span key={skill}>{skill}</span>)}
+                  </div>
+                  <p>{level.description}</p>
+                </div>
+                <strong>{level.code}&trade;</strong>
+                <small>{level.duration} Pathway &bull; Active</small>
+              </Link>
+            </li>
+          ))}
+        </ol>
       </section>
       <aside className="notice">
         <div className="icon">
