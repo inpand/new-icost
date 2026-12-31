@@ -1,7 +1,7 @@
+import '../styles/contact.css'
 import ContactDetails, { supportEmail } from './ContactDetails'
 import { ArrowIcon } from '../components/Icons'
 import Banner from '../components/Banner'
-import Breadcrumb from '../components/Breadcrumb'
 import { useLocation } from 'react-router-dom'
 import { useState, useRef, useEffect } from 'react'
 export default function Contact() {
@@ -42,9 +42,6 @@ export default function Contact() {
   return (
     <main id="contact">
       <div className="page">
-      <Breadcrumb>
-        <span>Contact</span>
-      </Breadcrumb>
       <Banner>
         <div className="page-intro">
           <span className="eyebrow">Connect with us</span>
