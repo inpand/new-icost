@@ -190,6 +190,8 @@ strong {
   top: 100%;
   left: -16px;
   min-width: 315px;
+  max-height: calc(100dvh - 100px);
+  overflow-y: auto;
   background: white;
   box-shadow: 0 12px 32px #142d4c1a;
   border: 1px solid var(--line);
@@ -1579,6 +1581,7 @@ input[type='checkbox'] {
   }
   .mobile-menu {
     display: inline-flex;
+    min-height: 44px;
   }
   .header-inner nav {
     display: none;
@@ -1589,7 +1592,7 @@ input[type='checkbox'] {
     gap: 0;
     border-top: 1px solid var(--line);
     padding-top: 8px;
-    max-height: calc(100dvh - 78px);
+    max-height: calc(100dvh - 100px);
     overflow-y: auto;
   }
   .header-inner nav.mobile-open {
@@ -1612,10 +1615,12 @@ input[type='checkbox'] {
   .drop-toggle {
     padding: 12px;
     width: 44px;
-    height: 40px;
+    height: 44px;
   }
   .dropdown {
     position: static;
+    max-height: none;
+    overflow: visible;
     flex-basis: 100%;
     min-width: 0;
     box-shadow: none;
@@ -1915,6 +1920,11 @@ input[type='checkbox'] {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
   }
+  .footer-group a {
+    padding-block: 7px;
+    margin-bottom: 2px;
+    font-size: 14px;
+  }
   .site-footer {
     padding: 25px 18px 16px;
   }
@@ -1935,10 +1945,12 @@ input[type='checkbox'] {
   }
 }
 
-@media (max-width: 390px) {
+@media (max-width: 520px) {
   .grid-4 {
     grid-template-columns: 1fr;
   }
+}
+@media (max-width: 390px) {
   .actions .primary,
   .actions .secondary {
     width: 100%;
