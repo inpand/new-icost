@@ -1,5 +1,5 @@
 import '../styles/aiceExplore.css'
-import { useState, useLayoutEffect, useRef } from 'react'
+import { useLayoutEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowIcon } from '../components/Icons'
 
@@ -322,24 +322,6 @@ export default function AiceExplore() {
     return () => observer.disconnect()
   }, [])
 
-  const [form, setForm] = useState({
-    name: '',
-    email: '',
-    interest: 'Should-costing',
-    goals: '',
-  })
-
-  const handleSubmit = (e) => {
-    e.preventDefault()
-    const subject = encodeURIComponent(
-      `AICE™ / iCost AI Founding Cohort Enquiry — ${form.name}`
-    )
-    const body = encodeURIComponent(
-      `Name: ${form.name}\nEmail: ${form.email}\nPrimary interest: ${form.interest}\n\nExperience and learning goals:\n${form.goals}`
-    )
-    window.location.href = `mailto:support@icostacademy.com?subject=${subject}&body=${body}`
-  }
-
   return (
     <main ref={page} id="aice-explore" className="icost-ai-page">
       <section className="iai-hero-section">
@@ -358,8 +340,8 @@ export default function AiceExplore() {
               real business decisions.
             </p>
             <div className="iai-hero-ctas">
-              <a href="#iai-apply" className="iai-btn-primary">
-                Join founding cohort priority list <ArrowIcon />
+              <a href="mailto:support@icostacademy.com" className="iai-btn-primary">
+                Enquire about the founding cohort <ArrowIcon />
               </a>
               <a href="#iai-curriculum" className="iai-btn-secondary">
                 Explore the syllabus <ArrowIcon />
@@ -415,7 +397,7 @@ export default function AiceExplore() {
           <a href="#iai-applications">Applications</a>
           <a href="#iai-membership">Membership</a>
           <a href="#iai-faq">FAQs</a>
-          <a href="#iai-apply" className="iai-nav-cta">Enquire Now</a>
+          <a href="mailto:support@icostacademy.com" className="iai-nav-cta">Enquire Now</a>
         </div>
       </nav>
 
@@ -595,88 +577,6 @@ export default function AiceExplore() {
                 <p>{item.a}</p>
               </details>
             ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="iai-apply" className="iai-section iai-section--alt">
-        <div className="iai-container">
-          <span className="iai-eyebrow">FOUNDING COHORT</span>
-          <h2 className="iai-section-heading">Become a founding member</h2>
-          <div className="iai-apply-grid">
-            <div className="iai-apply-desc">
-              <p>
-                Register your interest in iCost AI Professional. Share your
-                background and preferred application area to request membership
-                details.
-              </p>
-              <p className="iai-apply-note">
-                This is an enquiry, not a confirmed admission or payment
-                commitment.
-              </p>
-              <article className="iai-card iai-apply-card">
-                <span className="iai-card-num">CONTINUOUS LEARNING</span>
-                <h3>Built for professional evolution.</h3>
-                <p>
-                  Proposed updates, masterclasses and new use cases as industrial
-                  AI practices mature.
-                </p>
-              </article>
-            </div>
-
-            <form className="iai-form" onSubmit={handleSubmit}>
-              <label>
-                <span>Name</span>
-                <input
-                  type="text"
-                  required
-                  value={form.name}
-                  onChange={(e) => setForm({ ...form, name: e.target.value })}
-                  placeholder="Your full name"
-                />
-              </label>
-              <label>
-                <span>Email</span>
-                <input
-                  type="email"
-                  required
-                  value={form.email}
-                  onChange={(e) => setForm({ ...form, email: e.target.value })}
-                  placeholder="you@company.com"
-                />
-              </label>
-              <label>
-                <span>Primary interest</span>
-                <select
-                  value={form.interest}
-                  onChange={(e) =>
-                    setForm({ ...form, interest: e.target.value })
-                  }
-                >
-                  {INTEREST_OPTIONS.map((opt) => (
-                    <option key={opt} value={opt}>
-                      {opt}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <label>
-                <span>Experience and learning goals</span>
-                <textarea
-                  rows={4}
-                  value={form.goals}
-                  onChange={(e) => setForm({ ...form, goals: e.target.value })}
-                  placeholder="Share your background and what you want to achieve"
-                />
-              </label>
-              <button type="submit" className="iai-submit-btn">
-                Prepare membership enquiry <ArrowIcon />
-              </button>
-              <p className="iai-note">
-                Opens your email application. Send the prepared message to complete
-                your enquiry.
-              </p>
-            </form>
           </div>
         </div>
       </section>
