@@ -1,3 +1,4 @@
+import ContactDetails, { supportEmail } from './ContactDetails'
 import { ArrowIcon } from '../components/Icons'
 import Banner from '../components/Banner'
 import Breadcrumb from '../components/Breadcrumb'
@@ -39,19 +40,33 @@ export default function Contact() {
     setTimeout(() => URL.revokeObjectURL(link.href), 1000)
   }
   return (
-    <main id="contact" className="page">
+    <main id="contact">
+      <div className="page">
       <Breadcrumb>
         <span>Contact</span>
       </Breadcrumb>
       <Banner>
         <div className="page-intro">
-          <h1>Connect with iCost Academy.</h1>
+          <span className="eyebrow">Connect with us</span>
+          <h1>Let’s connect. <span>Let’s create value.</span></h1>
           <p>
-            For individual learning, corporate requirements, CostDEX services or
-            member support.
+            Have a question about our programs, certifications or corporate learning solutions?
+            <br />
+            Connect with iCost Academy in Canada or India.
           </p>
+          <div className="actions">
+            <a className="primary" href="#enquiry-form">Send an enquiry</a>
+            <a className="secondary" href={'mailto:' + supportEmail + '?subject=iCost%20Academy%20Enquiry'}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m3 6 9 6 9-6" />
+              </svg>
+              Email us
+            </a>
+          </div>
         </div>
       </Banner>
+      <ContactDetails />
       <section className="section contact-layout">
         <div className="contact-form">
           <h2>Tell us what you need.</h2>
@@ -194,11 +209,12 @@ export default function Contact() {
             </article>
           </div>
           <p className="small-note">
-            Official contact channels and live enquiry delivery will be added
+            Live enquiry delivery will be added
             before launch.
           </p>
         </aside>
       </section>
+      </div>
     </main>
   )
 }
