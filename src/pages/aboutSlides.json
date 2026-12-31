@@ -1,0 +1,28 @@
+[
+  {
+    "id": "main-capability",
+    "graphic": "/icost_value_creation_model.png",
+    "graphicDescriptions": [
+      "Understand the product, design intent, specifications, material and manufacturing process.",
+      "Build a bottom-up cost model using real process data, cost drivers and validated assumptions.",
+      "Identify cost and value opportunities through DFMA, Design-to-Cost (DtC), Design-to-Value (DtV) and VA/VE.",
+      "Evaluate supplier cost breakdowns, negotiate with facts and make informed, value-based decisions."
+    ],
+    "eyebrow": "School of Cost & Value Engineering",
+    "headline": "Develop People. Build Competency. Create Business Value.",
+    "description": "We develop professionals and strengthen organizations through industry-led education in Cost Engineering, Should-Costing, Value Engineering and commercial decision-making.",
+    "primaryCta": {
+      "text": "Explore Programs",
+      "href": "/programs"
+    },
+    "indicatorTitle": "Strategic Capability"
+  },
+  {
+    "id": "applied-engineering",
+    "image": "/about_hero_banner_board_visible.png",
+    "eyebrow": "Applied Engineering & Mentorship",
+    "headline": "Bridging engineering excellence with real-world cost intelligence.",
+    "description": "Practical shop-floor teardown, should-cost analytics, and industry-led mentoring that turn technical precision into lasting business impact.",
+    "indicatorTitle": "Applied Engineering"
+  }
+]
