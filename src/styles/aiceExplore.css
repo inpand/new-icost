@@ -440,6 +440,7 @@
   text-transform: uppercase;
   margin-bottom: 1rem;
 }
+.iai-hero-eyebrow::first-letter { text-transform: lowercase; }
 .iai-hero-ctas a, .iai-dark-cta {
   display: inline-flex;
   align-items: center;

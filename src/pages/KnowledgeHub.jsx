@@ -1,6 +1,6 @@
 import { Layers, Brain } from 'lucide-react';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { ArrowRight, ArrowUpRight, BookOpen, Check, Compass, Crown, Diamond, Gift, ShoppingBag, UserPlus, BrainCircuit, Calculator, ChevronDown, Handshake, Info, Lightbulb, Network, Search, Settings2, Target, X } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, BookOpen, Check, Compass, Crown, Diamond, Gift, ShoppingBag, UserPlus, BrainCircuit, Calculator, ChevronDown, Handshake, Lightbulb, Network, Search, Settings2, Target, X } from 'lucide-react';
 import catalogue from './catalogue.json';
 import './KnowledgeHubPage.css';
 
@@ -223,7 +223,7 @@ export default function KnowledgeHubPage() {
         <div className="carousel-images-container">
           <div
             className="carousel-slide active"
-            style={{ backgroundImage: 'url(/assets/images/knowledge_hub_new_banner.png)' }}
+            style={{ backgroundImage: 'url(/assets/images/knowledge-hub-academy.jpg)' }}
           >
             <div className="carousel-overlay"></div>
             <div className="carousel-content container">
@@ -422,10 +422,6 @@ export default function KnowledgeHubPage() {
               <span>Browse by discipline or resource format.</span>{' '}
               <span>AI Cost Engineering brings together <strong>20 planned membership resources</strong> across all five disciplines.</span>
             </p>
-          </div>
-          <div className="kh-catalogue-note">
-            <span className="kh-catalogue-note-icon"><Info size={23} aria-hidden="true" /></span>
-            <p>This is a preview of the proposed catalogue. Registration, member login, downloads and checkout are planned.</p>
           </div>
         </section>
       </div>

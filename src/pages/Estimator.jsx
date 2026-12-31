@@ -5,10 +5,6 @@ export default function Estimator() {
         <h1>iCost AI</h1>
         <a href="/estimator.html" target="_blank" rel="noopener">
           Open in new tab
-        </a>{' '}
-        &middot;{' '}
-        <a href="/estimator.html" download>
-          Download standalone tool
         </a>
       </section>
       <iframe
